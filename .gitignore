@@ -1,0 +1,20 @@
+# Java
+*.class
+*.jar
+
+# C / C++
+*.exe
+*.out
+*.o
+*.obj
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
