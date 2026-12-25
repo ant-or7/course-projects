@@ -1,0 +1,14 @@
+[
+    {"id": "E01", "title": "Lunch at canteen", "amount": 120.0, "category": "Food", "date": "2026-11-01"},
+    {"id": "E02", "title": "Bus fare", "amount": 40.0, "category": "Transport", "date": "2026-11-01"},
+    {"id": "E03", "title": "Python book", "amount": 450.0, "category": "Education", "date": "2026-11-02"},
+    {"id": "E04", "title": "Mobile recharge", "amount": 200.0, "category": "Bills", "date": "2026-11-03"},
+    {"id": "E05", "title": "Breakfast", "amount": 60.0, "category": "Food", "date": "2026-11-04"},
+    {"id": "E06", "title": "Rickshaw", "amount": 50.0, "category": "Transport", "date": "2026-11-04"},
+    {"id": "E07", "title": "Printing notes", "amount": 80.0, "category": "Education", "date": "2026-11-05"},
+    {"id": "E08", "title": "Internet bill", "amount": 500.0, "category": "Bills", "date": "2026-11-06"},
+    {"id": "E09", "title": "Birthday gift", "amount": 300.0, "category": "Other", "date": "2026-11-07"},
+    {"id": "E10", "title": "Dinner with friends", "amount": 350.0, "category": "Food", "date": "2026-11-08"},
+    {"id": "E11", "title": "Metro card top-up", "amount": 100.0, "category": "Transport", "date": "2026-11-09"},
+    {"id": "E12", "title": "Pen and notebook", "amount": 90.0, "category": "Education", "date": "2026-11-10"}
+]

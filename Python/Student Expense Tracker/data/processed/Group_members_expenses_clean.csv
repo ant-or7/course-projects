@@ -1,0 +1,1290 @@
+member,id,title,amount,category,date,month,weekday,is_weekend
+M1,M1-0006,Uber ride,80.0,Transport,2026-09-01,2026-09,Tuesday,False
+M1,M1-0004,Coffee,115.0,Food,2026-09-01,2026-09,Tuesday,False
+M1,M1-0003,Biryani,110.0,Food,2026-09-01,2026-09,Tuesday,False
+M1,M1-0005,Metro rail,95.0,Transport,2026-09-01,2026-09,Tuesday,False
+M1,M1-0002,Dinner outside,145.0,Food,2026-09-01,2026-09,Tuesday,False
+M1,M1-0011,Rickshaw,85.0,Transport,2026-09-02,2026-09,Wednesday,False
+M1,M1-0007,Biryani,120.0,Food,2026-09-02,2026-09,Wednesday,False
+M1,M1-0010,Uber ride,140.0,Transport,2026-09-02,2026-09,Wednesday,False
+M1,M1-0008,Tea and snacks,125.0,Food,2026-09-02,2026-09,Wednesday,False
+M1,M1-0012,Haircut,155.0,Other,2026-09-02,2026-09,Wednesday,False
+M1,M1-0009,Cng to campus,65.0,Transport,2026-09-02,2026-09,Wednesday,False
+M1,M1-0013,Fuchka with friends,70.0,Food,2026-09-03,2026-09,Thursday,False
+M1,M1-0019,Movie ticket,230.0,Other,2026-09-03,2026-09,Thursday,False
+M1,M1-0016,Tea and snacks,50.0,Food,2026-09-03,2026-09,Thursday,False
+M1,M1-0018,Photocopy,35.0,Education,2026-09-03,2026-09,Thursday,False
+M1,M1-0017,Uber ride,120.0,Transport,2026-09-03,2026-09,Thursday,False
+M1,M1-0015,Fuchka with friends,150.0,Food,2026-09-03,2026-09,Thursday,False
+M1,M1-0014,Dinner outside,65.0,Food,2026-09-03,2026-09,Thursday,False
+M1,M1-0023,Game top-up,65.0,Other,2026-09-04,2026-09,Friday,True
+M1,M1-0020,Fuchka with friends,160.0,Food,2026-09-04,2026-09,Friday,True
+M1,M1-0021,Dinner outside,60.0,Food,2026-09-04,2026-09,Friday,True
+M1,M1-0022,Python book,130.0,Education,2026-09-04,2026-09,Friday,True
+M1,M1-0024,Cng to campus,45.0,Transport,2026-09-05,2026-09,Saturday,True
+M1,M1-0025,Uber ride,90.0,Transport,2026-09-05,2026-09,Saturday,True
+M1,M1-0027,Biryani,75.0,Food,2026-09-06,2026-09,Sunday,False
+M1,M1-0030,Lab manual,480.0,Education,2026-09-06,2026-09,Sunday,False
+M1,M1-0028,Unknown,100.0,Food,2026-09-06,2026-09,Sunday,False
+M1,M1-0026,Biryani,155.0,Food,2026-09-06,2026-09,Sunday,False
+M1,M1-0029,Uber ride,65.0,Transport,2026-09-06,2026-09,Sunday,False
+M1,M1-0033,Bus fare,35.0,Transport,2026-09-07,2026-09,Monday,False
+M1,M1-0032,Lunch at canteen,150.0,Food,2026-09-07,2026-09,Monday,False
+M1,M1-0034,T-shirt,230.0,Other,2026-09-07,2026-09,Monday,False
+M1,M1-0037,Cng to campus,120.0,Transport,2026-09-08,2026-09,Tuesday,False
+M1,M1-0036,Tea and snacks,265.0,Food,2026-09-08,2026-09,Tuesday,False
+M1,M1-0038,Gift for friend,165.0,Other,2026-09-08,2026-09,Tuesday,False
+M1,M1-0035,Coffee,155.0,Food,2026-09-08,2026-09,Tuesday,False
+M1,M1-0040,Unknown,55.0,Food,2026-09-09,2026-09,Wednesday,False
+M1,M1-0039,Biryani,35.0,Food,2026-09-09,2026-09,Wednesday,False
+M1,M1-0041,Electricity share,415.0,Bills,2026-09-09,2026-09,Wednesday,False
+M1,M1-0044,Lunch at canteen,45.0,Food,2026-09-10,2026-09,Thursday,False
+M1,M1-0045,Lab manual,270.0,Education,2026-09-10,2026-09,Thursday,False
+M1,M1-0046,Online course,585.0,Education,2026-09-10,2026-09,Thursday,False
+M1,M1-0042,Lunch at canteen,125.0,Food,2026-09-10,2026-09,Thursday,False
+M1,M1-0043,Breakfast,65.0,Food,2026-09-10,2026-09,Thursday,False
+M1,M1-0048,Tea and snacks,105.0,Food,2026-09-11,2026-09,Friday,True
+M1,M1-0047,Coffee,185.0,Food,2026-09-11,2026-09,Friday,True
+M1,M1-0050,Coffee,105.0,Food,2026-09-12,2026-09,Saturday,True
+M1,M1-0052,Fuchka with friends,175.0,Food,2026-09-12,2026-09,Saturday,True
+M1,M1-0053,Lunch at canteen,45.0,Food,2026-09-12,2026-09,Saturday,True
+M1,M1-0051,Tea and snacks,45.0,Food,2026-09-12,2026-09,Saturday,True
+M1,M1-0054,Online course,525.0,Education,2026-09-12,2026-09,Saturday,True
+M1,M1-0055,Metro rail,40.0,Transport,2026-09-13,2026-09,Sunday,False
+M1,M1-0059,Cng to campus,40.0,Transport,2026-09-14,2026-09,Monday,False
+M1,M1-0057,Cng to campus,60.0,Transport,2026-09-14,2026-09,Monday,False
+M1,M1-0056,Coffee,160.0,Food,2026-09-14,2026-09,Monday,False
+M1,M1-0058,Bus fare,255.0,Transport,2026-09-14,2026-09,Monday,False
+M1,M1-0060,Tea and snacks,60.0,Food,2026-09-15,2026-09,Tuesday,False
+M1,M1-0061,Biryani,55.0,Food,2026-09-15,2026-09,Tuesday,False
+M1,M1-0062,Printing notes,165.0,Education,2026-09-15,2026-09,Tuesday,False
+M1,M1-0066,Bus fare,40.0,Transport,2026-09-16,2026-09,Wednesday,False
+M1,M1-0064,Fuchka with friends,205.0,Food,2026-09-16,2026-09,Wednesday,False
+M1,M1-0063,Coffee,70.0,Food,2026-09-16,2026-09,Wednesday,False
+M1,M1-0065,Dinner outside,90.0,Food,2026-09-16,2026-09,Wednesday,False
+M1,M1-0067,Dinner outside,95.0,Food,2026-09-17,2026-09,Thursday,False
+M1,M1-0071,Biryani,115.0,Food,2026-09-18,2026-09,Friday,True
+M1,M1-0070,Tea and snacks,60.0,Food,2026-09-18,2026-09,Friday,True
+M1,M1-0069,Lunch at canteen,200.0,Food,2026-09-18,2026-09,Friday,True
+M1,M1-0079,T-shirt,295.0,Other,2026-09-19,2026-09,Saturday,True
+M1,M1-0077,Fuchka with friends,130.0,Food,2026-09-19,2026-09,Saturday,True
+M1,M1-0073,Coffee,155.0,Food,2026-09-19,2026-09,Saturday,True
+M1,M1-0072,Lunch at canteen,35.0,Food,2026-09-19,2026-09,Saturday,True
+M1,M1-0078,Movie ticket,520.0,Other,2026-09-19,2026-09,Saturday,True
+M1,M1-0080,Movie ticket,780.0,Other,2026-09-19,2026-09,Saturday,True
+M1,M1-0074,Dinner outside,75.0,Food,2026-09-19,2026-09,Saturday,True
+M1,M1-0075,Lunch at canteen,100.0,Food,2026-09-19,2026-09,Saturday,True
+M1,M1-0076,Breakfast,95.0,Food,2026-09-19,2026-09,Saturday,True
+M1,M1-0082,Dinner outside,90.0,Food,2026-09-20,2026-09,Sunday,False
+M1,M1-0081,Dinner outside,70.0,Food,2026-09-20,2026-09,Sunday,False
+M1,M1-0084,Uber ride,35.0,Transport,2026-09-21,2026-09,Monday,False
+M1,M1-0085,Python book,255.0,Education,2026-09-21,2026-09,Monday,False
+M1,M1-0083,Tea and snacks,35.0,Food,2026-09-21,2026-09,Monday,False
+M1,M1-0087,Gift for friend,410.0,Other,2026-09-22,2026-09,Tuesday,False
+M1,M1-0086,Tea and snacks,90.0,Food,2026-09-22,2026-09,Tuesday,False
+M1,M1-0089,Tea and snacks,245.0,Food,2026-09-23,2026-09,Wednesday,False
+M1,M1-0093,Breakfast,80.0,Food,2026-09-23,2026-09,Wednesday,False
+M1,M1-0095,Printing notes,55.0,Education,2026-09-23,2026-09,Wednesday,False
+M1,M1-0091,Biryani,115.0,Food,2026-09-23,2026-09,Wednesday,False
+M1,M1-0090,Biryani,35.0,Food,2026-09-23,2026-09,Wednesday,False
+M1,M1-0094,Metro rail,30.0,Transport,2026-09-23,2026-09,Wednesday,False
+M1,M1-0096,Medicine,360.0,Other,2026-09-23,2026-09,Wednesday,False
+M1,M1-0092,Unknown,230.0,Food,2026-09-23,2026-09,Wednesday,False
+M1,M1-0088,Fuchka with friends,60.0,Food,2026-09-23,2026-09,Wednesday,False
+M1,M1-0102,Cng to campus,95.0,Transport,2026-09-24,2026-09,Thursday,False
+M1,M1-0097,Lunch at canteen,305.0,Food,2026-09-24,2026-09,Thursday,False
+M1,M1-0101,Rickshaw,140.0,Transport,2026-09-24,2026-09,Thursday,False
+M1,M1-0098,Breakfast,75.0,Food,2026-09-24,2026-09,Thursday,False
+M1,M1-0100,Tea and snacks,160.0,Food,2026-09-24,2026-09,Thursday,False
+M1,M1-0099,Coffee,35.0,Food,2026-09-24,2026-09,Thursday,False
+M1,M1-0108,Game top-up,275.0,Other,2026-09-25,2026-09,Friday,True
+M1,M1-0107,Tea and snacks,55.0,Food,2026-09-25,2026-09,Friday,True
+M1,M1-0106,Biryani,80.0,Food,2026-09-25,2026-09,Friday,True
+M1,M1-0103,Tea and snacks,170.0,Food,2026-09-25,2026-09,Friday,True
+M1,M1-0105,Biryani,95.0,Food,2026-09-25,2026-09,Friday,True
+M1,M1-0104,Tea and snacks,105.0,Food,2026-09-25,2026-09,Friday,True
+M1,M1-0110,Breakfast,110.0,Food,2026-09-26,2026-09,Saturday,True
+M1,M1-0114,Mobile recharge,750.0,Bills,2026-09-27,2026-09,Sunday,False
+M1,M1-0112,Breakfast,35.0,Food,2026-09-27,2026-09,Sunday,False
+M1,M1-0111,Fuchka with friends,80.0,Food,2026-09-27,2026-09,Sunday,False
+M1,M1-0113,Rickshaw,35.0,Transport,2026-09-27,2026-09,Sunday,False
+M1,M1-0115,Biryani,130.0,Food,2026-09-28,2026-09,Monday,False
+M1,M1-0117,Rickshaw,35.0,Transport,2026-09-28,2026-09,Monday,False
+M1,M1-0121,Dinner outside,90.0,Food,2026-09-30,2026-09,Wednesday,False
+M1,M1-0119,Dinner outside,100.0,Food,2026-09-30,2026-09,Wednesday,False
+M1,M1-0118,Breakfast,135.0,Food,2026-09-30,2026-09,Wednesday,False
+M1,M1-0120,Biryani,140.0,Food,2026-09-30,2026-09,Wednesday,False
+M1,M1-0122,Online course,265.0,Education,2026-09-30,2026-09,Wednesday,False
+M1,M1-0124,Dinner outside,80.0,Food,2026-10-01,2026-10,Thursday,False
+M1,M1-0125,Dinner outside,75.0,Food,2026-10-01,2026-10,Thursday,False
+M1,M1-0126,Bus fare,140.0,Transport,2026-10-01,2026-10,Thursday,False
+M1,M1-0127,Game top-up,925.0,Other,2026-10-01,2026-10,Thursday,False
+M1,M1-0123,Biryani,220.0,Food,2026-10-01,2026-10,Thursday,False
+M1,M1-0129,Fuchka with friends,100.0,Food,2026-10-02,2026-10,Friday,True
+M1,M1-0130,Tea and snacks,280.0,Food,2026-10-02,2026-10,Friday,True
+M1,M1-0128,Dinner outside,195.0,Food,2026-10-02,2026-10,Friday,True
+M1,M1-0131,Tea and snacks,65.0,Food,2026-10-02,2026-10,Friday,True
+M1,M1-0134,Mobile recharge,115.0,Bills,2026-10-03,2026-10,Saturday,True
+M1,M1-0132,Tea and snacks,115.0,Food,2026-10-03,2026-10,Saturday,True
+M1,M1-0133,Lunch at canteen,50.0,Food,2026-10-03,2026-10,Saturday,True
+M1,M1-0135,Online course,360.0,Education,2026-10-03,2026-10,Saturday,True
+M1,M1-0136,Lunch at canteen,40.0,Food,2026-10-04,2026-10,Sunday,False
+M1,M1-0141,T-shirt,335.0,Other,2026-10-05,2026-10,Monday,False
+M1,M1-0139,Biryani,55.0,Food,2026-10-05,2026-10,Monday,False
+M1,M1-0142,Haircut,320.0,Other,2026-10-05,2026-10,Monday,False
+M1,M1-0140,Fuchka with friends,205.0,Food,2026-10-05,2026-10,Monday,False
+M1,M1-0138,Coffee,85.0,Food,2026-10-05,2026-10,Monday,False
+M1,M1-0146,Printing notes,120.0,Education,2026-10-06,2026-10,Tuesday,False
+M1,M1-0145,Cng to campus,25.0,Transport,2026-10-06,2026-10,Tuesday,False
+M1,M1-0144,Biryani,110.0,Food,2026-10-06,2026-10,Tuesday,False
+M1,M1-0148,Movie ticket,170.0,Other,2026-10-07,2026-10,Wednesday,False
+M1,M1-0147,Coffee,50.0,Food,2026-10-07,2026-10,Wednesday,False
+M1,M1-0149,Tea and snacks,115.0,Food,2026-10-08,2026-10,Thursday,False
+M1,M1-0150,Biryani,65.0,Food,2026-10-08,2026-10,Thursday,False
+M1,M1-0153,Unknown,65.0,Transport,2026-10-08,2026-10,Thursday,False
+M1,M1-0152,Uber ride,85.0,Transport,2026-10-08,2026-10,Thursday,False
+M1,M1-0151,Breakfast,200.0,Food,2026-10-08,2026-10,Thursday,False
+M1,M1-0156,Biryani,30.0,Food,2026-10-09,2026-10,Friday,True
+M1,M1-0157,Dinner outside,185.0,Food,2026-10-09,2026-10,Friday,True
+M1,M1-0154,Fuchka with friends,70.0,Food,2026-10-09,2026-10,Friday,True
+M1,M1-0155,Coffee,95.0,Food,2026-10-09,2026-10,Friday,True
+M1,M1-0158,Cng to campus,45.0,Transport,2026-10-09,2026-10,Friday,True
+M1,M1-0164,Breakfast,200.0,Food,2026-10-10,2026-10,Saturday,True
+M1,M1-0159,Fuchka with friends,175.0,Food,2026-10-10,2026-10,Saturday,True
+M1,M1-0166,Biryani,125.0,Food,2026-10-10,2026-10,Saturday,True
+M1,M1-0165,Dinner outside,100.0,Food,2026-10-10,2026-10,Saturday,True
+M1,M1-0163,Biryani,75.0,Food,2026-10-10,2026-10,Saturday,True
+M1,M1-0160,Tea and snacks,110.0,Food,2026-10-10,2026-10,Saturday,True
+M1,M1-0162,Tea and snacks,125.0,Food,2026-10-10,2026-10,Saturday,True
+M1,M1-0169,Breakfast,35.0,Food,2026-10-11,2026-10,Sunday,False
+M1,M1-0171,Rickshaw,85.0,Transport,2026-10-11,2026-10,Sunday,False
+M1,M1-0172,Printing notes,170.0,Education,2026-10-11,2026-10,Sunday,False
+M1,M1-0173,Medicine,185.0,Other,2026-10-11,2026-10,Sunday,False
+M1,M1-0170,Coffee,90.0,Food,2026-10-11,2026-10,Sunday,False
+M1,M1-0168,Tea and snacks,180.0,Food,2026-10-11,2026-10,Sunday,False
+M1,M1-0167,Breakfast,90.0,Food,2026-10-11,2026-10,Sunday,False
+M1,M1-0176,Gift for friend,220.0,Other,2026-10-12,2026-10,Monday,False
+M1,M1-0175,Tea and snacks,60.0,Food,2026-10-12,2026-10,Monday,False
+M1,M1-0174,Coffee,210.0,Food,2026-10-12,2026-10,Monday,False
+M1,M1-0179,Breakfast,50.0,Food,2026-10-13,2026-10,Tuesday,False
+M1,M1-0178,Dinner outside,245.0,Food,2026-10-13,2026-10,Tuesday,False
+M1,M1-0182,Game top-up,495.0,Other,2026-10-13,2026-10,Tuesday,False
+M1,M1-0177,Coffee,130.0,Food,2026-10-13,2026-10,Tuesday,False
+M1,M1-0180,Uber ride,145.0,Transport,2026-10-13,2026-10,Tuesday,False
+M1,M1-0181,Cng to campus,45.0,Transport,2026-10-13,2026-10,Tuesday,False
+M1,M1-0183,Dinner outside,240.0,Food,2026-10-14,2026-10,Wednesday,False
+M1,M1-0184,Breakfast,110.0,Food,2026-10-14,2026-10,Wednesday,False
+M1,M1-0185,Breakfast,80.0,Food,2026-10-15,2026-10,Thursday,False
+M1,M1-0187,Lunch at canteen,50.0,Food,2026-10-15,2026-10,Thursday,False
+M1,M1-0188,Cng to campus,35.0,Transport,2026-10-15,2026-10,Thursday,False
+M1,M1-0189,Dinner outside,115.0,Food,2026-10-16,2026-10,Friday,True
+M1,M1-0190,Cng to campus,30.0,Transport,2026-10-16,2026-10,Friday,True
+M1,M1-0193,Fuchka with friends,115.0,Food,2026-10-17,2026-10,Saturday,True
+M1,M1-0195,Unknown,60.0,Other,2026-10-17,2026-10,Saturday,True
+M1,M1-0194,Gym fee,225.0,Bills,2026-10-17,2026-10,Saturday,True
+M1,M1-0192,Breakfast,75.0,Food,2026-10-17,2026-10,Saturday,True
+M1,M1-0191,Biryani,155.0,Food,2026-10-17,2026-10,Saturday,True
+M1,M1-0197,Biryani,175.0,Food,2026-10-18,2026-10,Sunday,False
+M1,M1-0199,Metro rail,155.0,Transport,2026-10-18,2026-10,Sunday,False
+M1,M1-0196,Tea and snacks,155.0,Food,2026-10-18,2026-10,Sunday,False
+M1,M1-0198,Fuchka with friends,225.0,Food,2026-10-18,2026-10,Sunday,False
+M1,M1-0200,Coffee,85.0,Food,2026-10-19,2026-10,Monday,False
+M1,M1-0201,Metro rail,25.0,Transport,2026-10-19,2026-10,Monday,False
+M1,M1-0205,Gym fee,400.0,Bills,2026-10-20,2026-10,Tuesday,False
+M1,M1-0204,Electricity share,215.0,Bills,2026-10-20,2026-10,Tuesday,False
+M1,M1-0203,Rickshaw,60.0,Transport,2026-10-20,2026-10,Tuesday,False
+M1,M1-0202,Rickshaw,145.0,Transport,2026-10-20,2026-10,Tuesday,False
+M1,M1-0206,Movie ticket,215.0,Other,2026-10-20,2026-10,Tuesday,False
+M1,M1-0209,Metro rail,265.0,Transport,2026-10-21,2026-10,Wednesday,False
+M1,M1-0211,Bus fare,115.0,Transport,2026-10-21,2026-10,Wednesday,False
+M1,M1-0210,Rickshaw,25.0,Transport,2026-10-21,2026-10,Wednesday,False
+M1,M1-0212,Movie ticket,540.0,Other,2026-10-21,2026-10,Wednesday,False
+M1,M1-0208,Uber ride,90.0,Transport,2026-10-21,2026-10,Wednesday,False
+M1,M1-0207,Lunch at canteen,85.0,Food,2026-10-21,2026-10,Wednesday,False
+M1,M1-0213,Tea and snacks,205.0,Food,2026-10-23,2026-10,Friday,True
+M1,M1-0216,Dinner outside,125.0,Food,2026-10-23,2026-10,Friday,True
+M1,M1-0214,Dinner outside,160.0,Food,2026-10-23,2026-10,Friday,True
+M1,M1-0215,Breakfast,115.0,Food,2026-10-23,2026-10,Friday,True
+M1,M1-0218,Dinner outside,110.0,Food,2026-10-23,2026-10,Friday,True
+M1,M1-0217,Lunch at canteen,90.0,Food,2026-10-23,2026-10,Friday,True
+M1,M1-0219,Unknown,90.0,Food,2026-10-24,2026-10,Saturday,True
+M1,M1-0221,Biryani,90.0,Food,2026-10-24,2026-10,Saturday,True
+M1,M1-0222,Stationery,110.0,Education,2026-10-24,2026-10,Saturday,True
+M1,M1-0220,Fuchka with friends,80.0,Food,2026-10-24,2026-10,Saturday,True
+M1,M1-0225,Rickshaw,110.0,Transport,2026-10-25,2026-10,Sunday,False
+M1,M1-0224,Breakfast,170.0,Food,2026-10-25,2026-10,Sunday,False
+M1,M1-0227,Python book,380.0,Education,2026-10-25,2026-10,Sunday,False
+M1,M1-0223,Coffee,55.0,Food,2026-10-25,2026-10,Sunday,False
+M1,M1-0226,Rickshaw,110.0,Transport,2026-10-25,2026-10,Sunday,False
+M1,M1-0232,Online course,55.0,Education,2026-10-26,2026-10,Monday,False
+M1,M1-0228,Tea and snacks,90.0,Food,2026-10-26,2026-10,Monday,False
+M1,M1-0229,Dinner outside,225.0,Food,2026-10-26,2026-10,Monday,False
+M1,M1-0230,Uber ride,50.0,Transport,2026-10-26,2026-10,Monday,False
+M1,M1-0231,Cng to campus,60.0,Transport,2026-10-26,2026-10,Monday,False
+M1,M1-0234,Gift for friend,130.0,Other,2026-10-27,2026-10,Tuesday,False
+M1,M1-0233,Fuchka with friends,260.0,Food,2026-10-27,2026-10,Tuesday,False
+M1,M1-0238,Photocopy,335.0,Education,2026-10-28,2026-10,Wednesday,False
+M1,M1-0236,Biryani,175.0,Food,2026-10-28,2026-10,Wednesday,False
+M1,M1-0235,Tea and snacks,75.0,Food,2026-10-28,2026-10,Wednesday,False
+M1,M1-0237,Coffee,85.0,Food,2026-10-28,2026-10,Wednesday,False
+M1,M1-0241,Bus fare,30.0,Transport,2026-10-29,2026-10,Thursday,False
+M1,M1-0240,Fuchka with friends,55.0,Food,2026-10-29,2026-10,Thursday,False
+M1,M1-0239,Dinner outside,80.0,Food,2026-10-29,2026-10,Thursday,False
+M1,M1-0248,Uber ride,100.0,Transport,2026-10-30,2026-10,Friday,True
+M1,M1-0245,Dinner outside,30.0,Food,2026-10-30,2026-10,Friday,True
+M1,M1-0244,Fuchka with friends,135.0,Food,2026-10-30,2026-10,Friday,True
+M1,M1-0243,Coffee,40.0,Food,2026-10-30,2026-10,Friday,True
+M1,M1-0246,Tea and snacks,60.0,Food,2026-10-30,2026-10,Friday,True
+M1,M1-0247,Bus fare,130.0,Transport,2026-10-30,2026-10,Friday,True
+M1,M1-0242,Breakfast,85.0,Food,2026-10-30,2026-10,Friday,True
+M1,M1-0249,Breakfast,95.0,Food,2026-10-31,2026-10,Saturday,True
+M1,M1-0250,Biryani,60.0,Food,2026-10-31,2026-10,Saturday,True
+M1,M1-0251,Fuchka with friends,120.0,Food,2026-10-31,2026-10,Saturday,True
+M1,M1-0252,Biryani,110.0,Food,2026-10-31,2026-10,Saturday,True
+M1,M1-0254,Breakfast,45.0,Food,2026-10-31,2026-10,Saturday,True
+M1,M1-0253,Dinner outside,185.0,Food,2026-10-31,2026-10,Saturday,True
+M1,M1-0255,Dinner outside,40.0,Food,2026-11-01,2026-11,Sunday,False
+M1,M1-0257,Printing notes,465.0,Education,2026-11-01,2026-11,Sunday,False
+M1,M1-0256,Cng to campus,30.0,Transport,2026-11-01,2026-11,Sunday,False
+M1,M1-0260,Bus fare,100.0,Transport,2026-11-02,2026-11,Monday,False
+M1,M1-0261,Photocopy,210.0,Education,2026-11-02,2026-11,Monday,False
+M1,M1-0259,Tea and snacks,100.0,Food,2026-11-02,2026-11,Monday,False
+M1,M1-0258,Biryani,60.0,Food,2026-11-02,2026-11,Monday,False
+M1,M1-0262,Dinner outside,240.0,Food,2026-11-03,2026-11,Tuesday,False
+M1,M1-0265,Uber ride,185.0,Transport,2026-11-03,2026-11,Tuesday,False
+M1,M1-0264,Rickshaw,45.0,Transport,2026-11-03,2026-11,Tuesday,False
+M1,M1-0263,Coffee,55.0,Food,2026-11-03,2026-11,Tuesday,False
+M1,M1-0266,Fuchka with friends,75.0,Food,2026-11-04,2026-11,Wednesday,False
+M1,M1-0267,Metro rail,25.0,Transport,2026-11-04,2026-11,Wednesday,False
+M1,M1-0268,Cng to campus,60.0,Transport,2026-11-04,2026-11,Wednesday,False
+M1,M1-0269,Haircut,1010.0,Other,2026-11-04,2026-11,Wednesday,False
+M1,M1-0270,Photocopy,165.0,Education,2026-11-05,2026-11,Thursday,False
+M1,M1-0271,Tea and snacks,120.0,Food,2026-11-06,2026-11,Friday,True
+M1,M1-0275,Fuchka with friends,185.0,Food,2026-11-06,2026-11,Friday,True
+M1,M1-0274,Fuchka with friends,205.0,Food,2026-11-06,2026-11,Friday,True
+M1,M1-0273,Tea and snacks,60.0,Food,2026-11-06,2026-11,Friday,True
+M1,M1-0272,Biryani,35.0,Food,2026-11-06,2026-11,Friday,True
+M1,M1-0278,Fuchka with friends,70.0,Food,2026-11-07,2026-11,Saturday,True
+M1,M1-0276,Coffee,155.0,Food,2026-11-07,2026-11,Saturday,True
+M1,M1-0281,Photocopy,295.0,Education,2026-11-07,2026-11,Saturday,True
+M1,M1-0282,Medicine,350.0,Other,2026-11-07,2026-11,Saturday,True
+M1,M1-0279,Breakfast,80.0,Food,2026-11-07,2026-11,Saturday,True
+M1,M1-0280,Dinner outside,45.0,Food,2026-11-07,2026-11,Saturday,True
+M1,M1-0277,Breakfast,45.0,Food,2026-11-07,2026-11,Saturday,True
+M1,M1-0290,Internet bill,785.0,Bills,2026-11-09,2026-11,Monday,False
+M1,M1-0287,Lunch at canteen,105.0,Food,2026-11-09,2026-11,Monday,False
+M1,M1-0283,Biryani,125.0,Food,2026-11-09,2026-11,Monday,False
+M1,M1-0292,Online course,100.0,Education,2026-11-09,2026-11,Monday,False
+M1,M1-0288,Metro rail,190.0,Transport,2026-11-09,2026-11,Monday,False
+M1,M1-0291,Online course,600.0,Education,2026-11-09,2026-11,Monday,False
+M1,M1-0286,Biryani,45.0,Food,2026-11-09,2026-11,Monday,False
+M1,M1-0285,Tea and snacks,60.0,Food,2026-11-09,2026-11,Monday,False
+M1,M1-0284,Breakfast,40.0,Food,2026-11-09,2026-11,Monday,False
+M1,M1-0289,Cng to campus,95.0,Transport,2026-11-09,2026-11,Monday,False
+M1,M1-0293,Cng to campus,45.0,Transport,2026-11-10,2026-11,Tuesday,False
+M1,M1-0294,Haircut,150.0,Other,2026-11-10,2026-11,Tuesday,False
+M1,M1-0297,Lab manual,200.0,Education,2026-11-11,2026-11,Wednesday,False
+M1,M1-0295,Dinner outside,75.0,Food,2026-11-11,2026-11,Wednesday,False
+M1,M1-0296,Bus fare,65.0,Transport,2026-11-11,2026-11,Wednesday,False
+M1,M1-0298,Coffee,135.0,Food,2026-11-12,2026-11,Thursday,False
+M1,M1-0299,Breakfast,110.0,Food,2026-11-12,2026-11,Thursday,False
+M1,M1-0300,Lab manual,120.0,Education,2026-11-12,2026-11,Thursday,False
+M1,M1-0301,Printing notes,125.0,Education,2026-11-12,2026-11,Thursday,False
+M1,M1-0302,Haircut,330.0,Other,2026-11-12,2026-11,Thursday,False
+M1,M1-0304,Dinner outside,120.0,Food,2026-11-13,2026-11,Friday,True
+M1,M1-0303,Breakfast,60.0,Food,2026-11-13,2026-11,Friday,True
+M1,M1-0305,Tea and snacks,145.0,Food,2026-11-13,2026-11,Friday,True
+M1,M1-0307,Dinner outside,175.0,Food,2026-11-14,2026-11,Saturday,True
+M1,M1-0308,Dinner outside,150.0,Food,2026-11-14,2026-11,Saturday,True
+M1,M1-0309,Cng to campus,85.0,Transport,2026-11-14,2026-11,Saturday,True
+M1,M1-0306,Tea and snacks,80.0,Food,2026-11-14,2026-11,Saturday,True
+M1,M1-0310,Breakfast,140.0,Food,2026-11-15,2026-11,Sunday,False
+M1,M1-0313,Lab manual,230.0,Education,2026-11-16,2026-11,Monday,False
+M1,M1-0311,Fuchka with friends,130.0,Food,2026-11-16,2026-11,Monday,False
+M1,M1-0312,Printing notes,115.0,Education,2026-11-16,2026-11,Monday,False
+M1,M1-0314,Coffee,265.0,Food,2026-11-17,2026-11,Tuesday,False
+M1,M1-0317,Bus fare,80.0,Transport,2026-11-18,2026-11,Wednesday,False
+M1,M1-0316,Lunch at canteen,80.0,Food,2026-11-18,2026-11,Wednesday,False
+M1,M1-0319,Tea and snacks,50.0,Food,2026-11-19,2026-11,Thursday,False
+M1,M1-0324,Metro rail,135.0,Transport,2026-11-19,2026-11,Thursday,False
+M1,M1-0326,Stationery,155.0,Education,2026-11-19,2026-11,Thursday,False
+M1,M1-0322,Biryani,100.0,Food,2026-11-19,2026-11,Thursday,False
+M1,M1-0320,Coffee,50.0,Food,2026-11-19,2026-11,Thursday,False
+M1,M1-0325,Cng to campus,50.0,Transport,2026-11-19,2026-11,Thursday,False
+M1,M1-0321,Tea and snacks,85.0,Food,2026-11-19,2026-11,Thursday,False
+M1,M1-0318,Breakfast,100.0,Food,2026-11-19,2026-11,Thursday,False
+M1,M1-0332,Bus fare,45.0,Transport,2026-11-20,2026-11,Friday,True
+M1,M1-0328,Tea and snacks,180.0,Food,2026-11-20,2026-11,Friday,True
+M1,M1-0333,Printing notes,145.0,Education,2026-11-20,2026-11,Friday,True
+M1,M1-0330,Coffee,75.0,Food,2026-11-20,2026-11,Friday,True
+M1,M1-0327,Dinner outside,180.0,Food,2026-11-20,2026-11,Friday,True
+M1,M1-0331,Bus fare,45.0,Transport,2026-11-20,2026-11,Friday,True
+M1,M1-0334,Lunch at canteen,55.0,Food,2026-11-21,2026-11,Saturday,True
+M1,M1-0337,Biryani,85.0,Food,2026-11-21,2026-11,Saturday,True
+M1,M1-0335,Breakfast,125.0,Food,2026-11-21,2026-11,Saturday,True
+M1,M1-0339,Bus fare,135.0,Transport,2026-11-21,2026-11,Saturday,True
+M1,M1-0338,Uber ride,35.0,Transport,2026-11-21,2026-11,Saturday,True
+M1,M1-0343,Cng to campus,115.0,Transport,2026-11-22,2026-11,Sunday,False
+M1,M1-0340,Breakfast,45.0,Food,2026-11-22,2026-11,Sunday,False
+M1,M1-0342,Fuchka with friends,90.0,Food,2026-11-22,2026-11,Sunday,False
+M1,M1-0341,Coffee,50.0,Food,2026-11-22,2026-11,Sunday,False
+M1,M1-0344,Uber ride,45.0,Transport,2026-11-22,2026-11,Sunday,False
+M1,M1-0347,Photocopy,80.0,Education,2026-11-23,2026-11,Monday,False
+M1,M1-0345,Bus fare,70.0,Transport,2026-11-23,2026-11,Monday,False
+M1,M1-0349,Photocopy,290.0,Education,2026-11-24,2026-11,Tuesday,False
+M1,M1-0348,Dinner outside,35.0,Food,2026-11-24,2026-11,Tuesday,False
+M1,M1-0351,Rickshaw,40.0,Transport,2026-11-25,2026-11,Wednesday,False
+M1,M1-0352,Uber ride,115.0,Transport,2026-11-25,2026-11,Wednesday,False
+M1,M1-0350,Biryani,275.0,Food,2026-11-25,2026-11,Wednesday,False
+M1,M1-0354,Biryani,50.0,Food,2026-11-26,2026-11,Thursday,False
+M1,M1-0355,Coffee,70.0,Food,2026-11-26,2026-11,Thursday,False
+M1,M1-0353,Coffee,200.0,Food,2026-11-26,2026-11,Thursday,False
+M1,M1-0356,Fuchka with friends,75.0,Food,2026-11-26,2026-11,Thursday,False
+M1,M1-0358,Uber ride,30.0,Transport,2026-11-26,2026-11,Thursday,False
+M1,M1-0357,Breakfast,85.0,Food,2026-11-26,2026-11,Thursday,False
+M1,M1-0366,Bus fare,35.0,Transport,2026-11-27,2026-11,Friday,True
+M1,M1-0368,Photocopy,275.0,Education,2026-11-27,2026-11,Friday,True
+M1,M1-0362,Dinner outside,95.0,Food,2026-11-27,2026-11,Friday,True
+M1,M1-0359,Coffee,205.0,Food,2026-11-27,2026-11,Friday,True
+M1,M1-0364,Breakfast,45.0,Food,2026-11-27,2026-11,Friday,True
+M1,M1-0363,Biryani,185.0,Food,2026-11-27,2026-11,Friday,True
+M1,M1-0360,Dinner outside,95.0,Food,2026-11-27,2026-11,Friday,True
+M1,M1-0361,Coffee,195.0,Food,2026-11-27,2026-11,Friday,True
+M1,M1-0365,Breakfast,115.0,Food,2026-11-27,2026-11,Friday,True
+M1,M1-0367,Uber ride,50.0,Transport,2026-11-27,2026-11,Friday,True
+M1,M1-0369,Printing notes,40.0,Education,2026-11-27,2026-11,Friday,True
+M1,M1-0371,Dinner outside,150.0,Food,2026-11-28,2026-11,Saturday,True
+M1,M1-0372,Uber ride,90.0,Transport,2026-11-28,2026-11,Saturday,True
+M1,M1-0370,Breakfast,155.0,Food,2026-11-28,2026-11,Saturday,True
+M1,M1-0374,Tea and snacks,165.0,Food,2026-11-29,2026-11,Sunday,False
+M1,M1-0373,Biryani,120.0,Food,2026-11-29,2026-11,Sunday,False
+M1,M1-0375,Fuchka with friends,115.0,Food,2026-11-30,2026-11,Monday,False
+M1,M1-0378,Stationery,90.0,Education,2026-11-30,2026-11,Monday,False
+M1,M1-0377,Printing notes,30.0,Education,2026-11-30,2026-11,Monday,False
+M1,M1-0376,Uber ride,135.0,Transport,2026-11-30,2026-11,Monday,False
+M2,M2-0003,Mobile recharge,275.0,Bills,2026-09-01,2026-09,Tuesday,False
+M2,M2-0005,Online course,110.0,Education,2026-09-01,2026-09,Tuesday,False
+M2,M2-0004,Mobile recharge,645.0,Bills,2026-09-01,2026-09,Tuesday,False
+M2,M2-0006,T-shirt,515.0,Other,2026-09-01,2026-09,Tuesday,False
+M2,M2-0001,Fuchka with friends,60.0,Food,2026-09-01,2026-09,Tuesday,False
+M2,M2-0002,Unknown,75.0,Transport,2026-09-01,2026-09,Tuesday,False
+M2,M2-0011,Photocopy,410.0,Education,2026-09-02,2026-09,Wednesday,False
+M2,M2-0009,Rickshaw,115.0,Transport,2026-09-02,2026-09,Wednesday,False
+M2,M2-0007,Coffee,105.0,Food,2026-09-02,2026-09,Wednesday,False
+M2,M2-0010,Rickshaw,75.0,Transport,2026-09-02,2026-09,Wednesday,False
+M2,M2-0008,Biryani,120.0,Food,2026-09-02,2026-09,Wednesday,False
+M2,M2-0013,Rickshaw,110.0,Transport,2026-09-03,2026-09,Thursday,False
+M2,M2-0012,Rickshaw,120.0,Transport,2026-09-03,2026-09,Thursday,False
+M2,M2-0017,Biryani,70.0,Food,2026-09-04,2026-09,Friday,True
+M2,M2-0015,Coffee,50.0,Food,2026-09-04,2026-09,Friday,True
+M2,M2-0018,Rickshaw,100.0,Transport,2026-09-04,2026-09,Friday,True
+M2,M2-0019,Metro rail,85.0,Transport,2026-09-04,2026-09,Friday,True
+M2,M2-0014,Fuchka with friends,50.0,Food,2026-09-04,2026-09,Friday,True
+M2,M2-0022,Lunch at canteen,75.0,Food,2026-09-05,2026-09,Saturday,True
+M2,M2-0023,Coffee,155.0,Food,2026-09-05,2026-09,Saturday,True
+M2,M2-0020,Biryani,50.0,Food,2026-09-05,2026-09,Saturday,True
+M2,M2-0024,Bus fare,90.0,Transport,2026-09-05,2026-09,Saturday,True
+M2,M2-0027,Movie ticket,100.0,Other,2026-09-06,2026-09,Sunday,False
+M2,M2-0026,Printing notes,340.0,Education,2026-09-06,2026-09,Sunday,False
+M2,M2-0025,Bus fare,135.0,Transport,2026-09-06,2026-09,Sunday,False
+M2,M2-0028,Fuchka with friends,75.0,Food,2026-09-07,2026-09,Monday,False
+M2,M2-0029,Dinner outside,50.0,Food,2026-09-07,2026-09,Monday,False
+M2,M2-0033,Cng to campus,185.0,Transport,2026-09-08,2026-09,Tuesday,False
+M2,M2-0032,Uber ride,45.0,Transport,2026-09-08,2026-09,Tuesday,False
+M2,M2-0031,Cng to campus,165.0,Transport,2026-09-08,2026-09,Tuesday,False
+M2,M2-0030,Bus fare,215.0,Transport,2026-09-08,2026-09,Tuesday,False
+M2,M2-0034,Coffee,75.0,Food,2026-09-09,2026-09,Wednesday,False
+M2,M2-0036,Bus fare,35.0,Transport,2026-09-09,2026-09,Wednesday,False
+M2,M2-0038,Uber ride,50.0,Transport,2026-09-09,2026-09,Wednesday,False
+M2,M2-0037,Metro rail,100.0,Transport,2026-09-09,2026-09,Wednesday,False
+M2,M2-0035,Fuchka with friends,45.0,Food,2026-09-09,2026-09,Wednesday,False
+M2,M2-0039,Rickshaw,65.0,Transport,2026-09-09,2026-09,Wednesday,False
+M2,M2-0043,Cng to campus,160.0,Transport,2026-09-10,2026-09,Thursday,False
+M2,M2-0044,Rickshaw,60.0,Transport,2026-09-10,2026-09,Thursday,False
+M2,M2-0042,Cng to campus,165.0,Transport,2026-09-10,2026-09,Thursday,False
+M2,M2-0040,Fuchka with friends,50.0,Food,2026-09-10,2026-09,Thursday,False
+M2,M2-0041,Cng to campus,90.0,Transport,2026-09-10,2026-09,Thursday,False
+M2,M2-0046,Game top-up,125.0,Other,2026-09-11,2026-09,Friday,True
+M2,M2-0045,Dinner outside,215.0,Food,2026-09-11,2026-09,Friday,True
+M2,M2-0048,Lunch at canteen,185.0,Food,2026-09-12,2026-09,Saturday,True
+M2,M2-0050,Rickshaw,85.0,Transport,2026-09-12,2026-09,Saturday,True
+M2,M2-0047,Fuchka with friends,170.0,Food,2026-09-12,2026-09,Saturday,True
+M2,M2-0049,Coffee,55.0,Food,2026-09-12,2026-09,Saturday,True
+M2,M2-0055,Cng to campus,80.0,Transport,2026-09-13,2026-09,Sunday,False
+M2,M2-0051,Coffee,125.0,Food,2026-09-13,2026-09,Sunday,False
+M2,M2-0056,Printing notes,85.0,Education,2026-09-13,2026-09,Sunday,False
+M2,M2-0052,Dinner outside,120.0,Food,2026-09-13,2026-09,Sunday,False
+M2,M2-0053,Bus fare,75.0,Transport,2026-09-13,2026-09,Sunday,False
+M2,M2-0054,Metro rail,65.0,Transport,2026-09-13,2026-09,Sunday,False
+M2,M2-0058,Bus fare,70.0,Transport,2026-09-14,2026-09,Monday,False
+M2,M2-0062,Uber ride,35.0,Transport,2026-09-14,2026-09,Monday,False
+M2,M2-0061,Metro rail,115.0,Transport,2026-09-14,2026-09,Monday,False
+M2,M2-0059,Metro rail,195.0,Transport,2026-09-14,2026-09,Monday,False
+M2,M2-0057,Breakfast,45.0,Food,2026-09-14,2026-09,Monday,False
+M2,M2-0060,Cng to campus,110.0,Transport,2026-09-14,2026-09,Monday,False
+M2,M2-0063,Cng to campus,155.0,Transport,2026-09-15,2026-09,Tuesday,False
+M2,M2-0064,Uber ride,135.0,Transport,2026-09-15,2026-09,Tuesday,False
+M2,M2-0065,Coffee,50.0,Food,2026-09-16,2026-09,Wednesday,False
+M2,M2-0068,Gift for friend,695.0,Other,2026-09-16,2026-09,Wednesday,False
+M2,M2-0067,Rickshaw,90.0,Transport,2026-09-16,2026-09,Wednesday,False
+M2,M2-0066,Biryani,45.0,Food,2026-09-16,2026-09,Wednesday,False
+M2,M2-0070,Fuchka with friends,55.0,Food,2026-09-17,2026-09,Thursday,False
+M2,M2-0071,Uber ride,90.0,Transport,2026-09-17,2026-09,Thursday,False
+M2,M2-0072,Bus fare,200.0,Transport,2026-09-17,2026-09,Thursday,False
+M2,M2-0073,Gift for friend,175.0,Other,2026-09-17,2026-09,Thursday,False
+M2,M2-0069,Fuchka with friends,95.0,Food,2026-09-17,2026-09,Thursday,False
+M2,M2-0074,Breakfast,60.0,Food,2026-09-18,2026-09,Friday,True
+M2,M2-0075,Rickshaw,115.0,Transport,2026-09-18,2026-09,Friday,True
+M2,M2-0076,Biryani,175.0,Food,2026-09-19,2026-09,Saturday,True
+M2,M2-0077,Dinner outside,135.0,Food,2026-09-19,2026-09,Saturday,True
+M2,M2-0078,Bus fare,75.0,Transport,2026-09-19,2026-09,Saturday,True
+M2,M2-0081,Electricity share,260.0,Bills,2026-09-20,2026-09,Sunday,False
+M2,M2-0080,Bus fare,110.0,Transport,2026-09-20,2026-09,Sunday,False
+M2,M2-0079,Lunch at canteen,100.0,Food,2026-09-20,2026-09,Sunday,False
+M2,M2-0085,Bus fare,150.0,Transport,2026-09-21,2026-09,Monday,False
+M2,M2-0084,Bus fare,40.0,Transport,2026-09-21,2026-09,Monday,False
+M2,M2-0083,Rickshaw,120.0,Transport,2026-09-21,2026-09,Monday,False
+M2,M2-0082,Lunch at canteen,180.0,Food,2026-09-21,2026-09,Monday,False
+M2,M2-0086,Lab manual,60.0,Education,2026-09-22,2026-09,Tuesday,False
+M2,M2-0087,Biryani,45.0,Food,2026-09-23,2026-09,Wednesday,False
+M2,M2-0088,Coffee,115.0,Food,2026-09-23,2026-09,Wednesday,False
+M2,M2-0090,Metro rail,75.0,Transport,2026-09-24,2026-09,Thursday,False
+M2,M2-0091,Metro rail,80.0,Transport,2026-09-24,2026-09,Thursday,False
+M2,M2-0093,Bus fare,100.0,Transport,2026-09-24,2026-09,Thursday,False
+M2,M2-0092,Uber ride,45.0,Transport,2026-09-24,2026-09,Thursday,False
+M2,M2-0089,Tea and snacks,110.0,Food,2026-09-24,2026-09,Thursday,False
+M2,M2-0096,Biryani,75.0,Food,2026-09-25,2026-09,Friday,True
+M2,M2-0095,Fuchka with friends,105.0,Food,2026-09-25,2026-09,Friday,True
+M2,M2-0097,Cng to campus,105.0,Transport,2026-09-25,2026-09,Friday,True
+M2,M2-0100,Gym fee,565.0,Bills,2026-09-26,2026-09,Saturday,True
+M2,M2-0098,Dinner outside,55.0,Food,2026-09-26,2026-09,Saturday,True
+M2,M2-0101,Haircut,240.0,Other,2026-09-26,2026-09,Saturday,True
+M2,M2-0099,Metro rail,105.0,Transport,2026-09-26,2026-09,Saturday,True
+M2,M2-0102,Lunch at canteen,70.0,Food,2026-09-27,2026-09,Sunday,False
+M2,M2-0104,Lunch at canteen,70.0,Food,2026-09-28,2026-09,Monday,False
+M2,M2-0105,Bus fare,25.0,Transport,2026-09-28,2026-09,Monday,False
+M2,M2-0103,Lunch at canteen,255.0,Food,2026-09-28,2026-09,Monday,False
+M2,M2-0106,Gym fee,435.0,Bills,2026-09-28,2026-09,Monday,False
+M2,M2-0109,Metro rail,170.0,Transport,2026-09-29,2026-09,Tuesday,False
+M2,M2-0108,Metro rail,115.0,Transport,2026-09-29,2026-09,Tuesday,False
+M2,M2-0110,Rickshaw,110.0,Transport,2026-09-29,2026-09,Tuesday,False
+M2,M2-0107,Unknown,160.0,Food,2026-09-29,2026-09,Tuesday,False
+M2,M2-0116,Printing notes,305.0,Education,2026-09-30,2026-09,Wednesday,False
+M2,M2-0113,Biryani,85.0,Food,2026-09-30,2026-09,Wednesday,False
+M2,M2-0114,Cng to campus,35.0,Transport,2026-09-30,2026-09,Wednesday,False
+M2,M2-0112,Dinner outside,45.0,Food,2026-09-30,2026-09,Wednesday,False
+M2,M2-0111,Breakfast,110.0,Food,2026-09-30,2026-09,Wednesday,False
+M2,M2-0115,Electricity share,460.0,Bills,2026-09-30,2026-09,Wednesday,False
+M2,M2-0120,Metro rail,85.0,Transport,2026-10-01,2026-10,Thursday,False
+M2,M2-0117,Breakfast,85.0,Food,2026-10-01,2026-10,Thursday,False
+M2,M2-0122,Uber ride,40.0,Transport,2026-10-01,2026-10,Thursday,False
+M2,M2-0118,Coffee,240.0,Food,2026-10-01,2026-10,Thursday,False
+M2,M2-0121,Cng to campus,55.0,Transport,2026-10-01,2026-10,Thursday,False
+M2,M2-0119,Dinner outside,85.0,Food,2026-10-01,2026-10,Thursday,False
+M2,M2-0126,Printing notes,275.0,Education,2026-10-02,2026-10,Friday,True
+M2,M2-0124,Cng to campus,180.0,Transport,2026-10-02,2026-10,Friday,True
+M2,M2-0123,Coffee,50.0,Food,2026-10-02,2026-10,Friday,True
+M2,M2-0125,Bus fare,70.0,Transport,2026-10-02,2026-10,Friday,True
+M2,M2-0127,Breakfast,70.0,Food,2026-10-03,2026-10,Saturday,True
+M2,M2-0128,Game top-up,545.0,Other,2026-10-03,2026-10,Saturday,True
+M2,M2-0129,Dinner outside,40.0,Food,2026-10-04,2026-10,Sunday,False
+M2,M2-0130,Cng to campus,85.0,Transport,2026-10-04,2026-10,Sunday,False
+M2,M2-0134,Metro rail,85.0,Transport,2026-10-04,2026-10,Sunday,False
+M2,M2-0132,Rickshaw,155.0,Transport,2026-10-04,2026-10,Sunday,False
+M2,M2-0131,Uber ride,125.0,Transport,2026-10-04,2026-10,Sunday,False
+M2,M2-0133,Cng to campus,60.0,Transport,2026-10-04,2026-10,Sunday,False
+M2,M2-0137,Metro rail,90.0,Transport,2026-10-05,2026-10,Monday,False
+M2,M2-0136,Biryani,90.0,Food,2026-10-05,2026-10,Monday,False
+M2,M2-0139,Uber ride,25.0,Transport,2026-10-05,2026-10,Monday,False
+M2,M2-0135,Dinner outside,270.0,Food,2026-10-05,2026-10,Monday,False
+M2,M2-0145,Cng to campus,95.0,Transport,2026-10-06,2026-10,Tuesday,False
+M2,M2-0146,Rickshaw,120.0,Transport,2026-10-06,2026-10,Tuesday,False
+M2,M2-0142,Tea and snacks,70.0,Food,2026-10-06,2026-10,Tuesday,False
+M2,M2-0141,Breakfast,125.0,Food,2026-10-06,2026-10,Tuesday,False
+M2,M2-0144,Metro rail,125.0,Transport,2026-10-06,2026-10,Tuesday,False
+M2,M2-0140,Breakfast,40.0,Food,2026-10-06,2026-10,Tuesday,False
+M2,M2-0147,Printing notes,560.0,Education,2026-10-06,2026-10,Tuesday,False
+M2,M2-0143,Uber ride,45.0,Transport,2026-10-06,2026-10,Tuesday,False
+M2,M2-0150,Cng to campus,90.0,Transport,2026-10-07,2026-10,Wednesday,False
+M2,M2-0151,Metro rail,160.0,Transport,2026-10-07,2026-10,Wednesday,False
+M2,M2-0149,Lunch at canteen,105.0,Food,2026-10-07,2026-10,Wednesday,False
+M2,M2-0148,Dinner outside,150.0,Food,2026-10-07,2026-10,Wednesday,False
+M2,M2-0152,Fuchka with friends,100.0,Food,2026-10-08,2026-10,Thursday,False
+M2,M2-0154,Mobile recharge,620.0,Bills,2026-10-08,2026-10,Thursday,False
+M2,M2-0153,Breakfast,105.0,Food,2026-10-08,2026-10,Thursday,False
+M2,M2-0155,Breakfast,105.0,Food,2026-10-09,2026-10,Friday,True
+M2,M2-0156,Tea and snacks,60.0,Food,2026-10-09,2026-10,Friday,True
+M2,M2-0157,Python book,385.0,Education,2026-10-10,2026-10,Saturday,True
+M2,M2-0161,Rickshaw,30.0,Transport,2026-10-11,2026-10,Sunday,False
+M2,M2-0158,Breakfast,200.0,Food,2026-10-11,2026-10,Sunday,False
+M2,M2-0159,Metro rail,55.0,Transport,2026-10-11,2026-10,Sunday,False
+M2,M2-0160,Cng to campus,25.0,Transport,2026-10-11,2026-10,Sunday,False
+M2,M2-0163,Metro rail,85.0,Transport,2026-10-12,2026-10,Monday,False
+M2,M2-0164,T-shirt,135.0,Other,2026-10-12,2026-10,Monday,False
+M2,M2-0162,Fuchka with friends,130.0,Food,2026-10-12,2026-10,Monday,False
+M2,M2-0166,Biryani,40.0,Food,2026-10-13,2026-10,Tuesday,False
+M2,M2-0165,Coffee,40.0,Food,2026-10-13,2026-10,Tuesday,False
+M2,M2-0168,Metro rail,100.0,Transport,2026-10-13,2026-10,Tuesday,False
+M2,M2-0167,Coffee,60.0,Food,2026-10-13,2026-10,Tuesday,False
+M2,M2-0169,Metro rail,90.0,Transport,2026-10-13,2026-10,Tuesday,False
+M2,M2-0174,Printing notes,325.0,Education,2026-10-14,2026-10,Wednesday,False
+M2,M2-0172,Bus fare,60.0,Transport,2026-10-14,2026-10,Wednesday,False
+M2,M2-0175,Game top-up,505.0,Other,2026-10-14,2026-10,Wednesday,False
+M2,M2-0171,Tea and snacks,220.0,Food,2026-10-14,2026-10,Wednesday,False
+M2,M2-0170,Biryani,50.0,Food,2026-10-14,2026-10,Wednesday,False
+M2,M2-0173,Online course,35.0,Education,2026-10-14,2026-10,Wednesday,False
+M2,M2-0176,Tea and snacks,135.0,Food,2026-10-15,2026-10,Thursday,False
+M2,M2-0177,Cng to campus,95.0,Transport,2026-10-15,2026-10,Thursday,False
+M2,M2-0178,Bus fare,90.0,Transport,2026-10-15,2026-10,Thursday,False
+M2,M2-0179,Metro rail,90.0,Transport,2026-10-15,2026-10,Thursday,False
+M2,M2-0182,Uber ride,50.0,Transport,2026-10-16,2026-10,Friday,True
+M2,M2-0181,Fuchka with friends,110.0,Food,2026-10-16,2026-10,Friday,True
+M2,M2-0183,Movie ticket,640.0,Other,2026-10-16,2026-10,Friday,True
+M2,M2-0180,Dinner outside,115.0,Food,2026-10-16,2026-10,Friday,True
+M2,M2-0184,Biryani,70.0,Food,2026-10-17,2026-10,Saturday,True
+M2,M2-0186,Dinner outside,200.0,Food,2026-10-17,2026-10,Saturday,True
+M2,M2-0187,Bus fare,35.0,Transport,2026-10-17,2026-10,Saturday,True
+M2,M2-0185,Breakfast,75.0,Food,2026-10-17,2026-10,Saturday,True
+M2,M2-0189,Haircut,720.0,Other,2026-10-18,2026-10,Sunday,False
+M2,M2-0188,Electricity share,390.0,Bills,2026-10-18,2026-10,Sunday,False
+M2,M2-0193,Rickshaw,125.0,Transport,2026-10-19,2026-10,Monday,False
+M2,M2-0190,Rickshaw,45.0,Transport,2026-10-19,2026-10,Monday,False
+M2,M2-0191,Bus fare,110.0,Transport,2026-10-19,2026-10,Monday,False
+M2,M2-0192,Rickshaw,60.0,Transport,2026-10-19,2026-10,Monday,False
+M2,M2-0198,Bus fare,55.0,Transport,2026-10-20,2026-10,Tuesday,False
+M2,M2-0196,Bus fare,90.0,Transport,2026-10-20,2026-10,Tuesday,False
+M2,M2-0197,Metro rail,60.0,Transport,2026-10-20,2026-10,Tuesday,False
+M2,M2-0194,Tea and snacks,40.0,Food,2026-10-20,2026-10,Tuesday,False
+M2,M2-0199,Movie ticket,360.0,Other,2026-10-20,2026-10,Tuesday,False
+M2,M2-0201,Fuchka with friends,110.0,Food,2026-10-21,2026-10,Wednesday,False
+M2,M2-0202,Breakfast,70.0,Food,2026-10-21,2026-10,Wednesday,False
+M2,M2-0203,Uber ride,120.0,Transport,2026-10-21,2026-10,Wednesday,False
+M2,M2-0200,Lunch at canteen,115.0,Food,2026-10-21,2026-10,Wednesday,False
+M2,M2-0206,Cng to campus,30.0,Transport,2026-10-22,2026-10,Thursday,False
+M2,M2-0204,Dinner outside,30.0,Food,2026-10-22,2026-10,Thursday,False
+M2,M2-0205,Metro rail,120.0,Transport,2026-10-22,2026-10,Thursday,False
+M2,M2-0208,Cng to campus,85.0,Transport,2026-10-22,2026-10,Thursday,False
+M2,M2-0207,Bus fare,165.0,Transport,2026-10-22,2026-10,Thursday,False
+M2,M2-0209,Stationery,75.0,Education,2026-10-22,2026-10,Thursday,False
+M2,M2-0211,Rickshaw,70.0,Transport,2026-10-23,2026-10,Friday,True
+M2,M2-0212,Cng to campus,35.0,Transport,2026-10-23,2026-10,Friday,True
+M2,M2-0210,Lunch at canteen,50.0,Food,2026-10-23,2026-10,Friday,True
+M2,M2-0213,Dinner outside,95.0,Food,2026-10-24,2026-10,Saturday,True
+M2,M2-0214,Biryani,190.0,Food,2026-10-24,2026-10,Saturday,True
+M2,M2-0215,Uber ride,75.0,Transport,2026-10-24,2026-10,Saturday,True
+M2,M2-0219,T-shirt,265.0,Other,2026-10-25,2026-10,Sunday,False
+M2,M2-0217,Bus fare,105.0,Transport,2026-10-25,2026-10,Sunday,False
+M2,M2-0216,Fuchka with friends,180.0,Food,2026-10-25,2026-10,Sunday,False
+M2,M2-0222,Uber ride,165.0,Transport,2026-10-26,2026-10,Monday,False
+M2,M2-0220,Coffee,105.0,Food,2026-10-26,2026-10,Monday,False
+M2,M2-0221,Metro rail,40.0,Transport,2026-10-26,2026-10,Monday,False
+M2,M2-0224,Photocopy,70.0,Education,2026-10-26,2026-10,Monday,False
+M2,M2-0223,Rickshaw,125.0,Transport,2026-10-26,2026-10,Monday,False
+M2,M2-0225,Fuchka with friends,160.0,Food,2026-10-27,2026-10,Tuesday,False
+M2,M2-0227,Uber ride,45.0,Transport,2026-10-27,2026-10,Tuesday,False
+M2,M2-0226,Uber ride,85.0,Transport,2026-10-27,2026-10,Tuesday,False
+M2,M2-0228,Bus fare,105.0,Transport,2026-10-28,2026-10,Wednesday,False
+M2,M2-0230,Online course,205.0,Education,2026-10-28,2026-10,Wednesday,False
+M2,M2-0229,Uber ride,110.0,Transport,2026-10-28,2026-10,Wednesday,False
+M2,M2-0233,Biryani,135.0,Food,2026-10-29,2026-10,Thursday,False
+M2,M2-0232,Fuchka with friends,80.0,Food,2026-10-29,2026-10,Thursday,False
+M2,M2-0234,Dinner outside,110.0,Food,2026-10-29,2026-10,Thursday,False
+M2,M2-0231,Biryani,60.0,Food,2026-10-29,2026-10,Thursday,False
+M2,M2-0236,Breakfast,85.0,Food,2026-10-30,2026-10,Friday,True
+M2,M2-0237,Lunch at canteen,190.0,Food,2026-10-30,2026-10,Friday,True
+M2,M2-0238,Fuchka with friends,125.0,Food,2026-10-30,2026-10,Friday,True
+M2,M2-0240,Coffee,55.0,Food,2026-10-31,2026-10,Saturday,True
+M2,M2-0241,Lunch at canteen,95.0,Food,2026-10-31,2026-10,Saturday,True
+M2,M2-0242,Cng to campus,85.0,Transport,2026-10-31,2026-10,Saturday,True
+M2,M2-0239,Tea and snacks,110.0,Food,2026-10-31,2026-10,Saturday,True
+M2,M2-0244,Metro rail,100.0,Transport,2026-11-01,2026-11,Sunday,False
+M2,M2-0243,Cng to campus,150.0,Transport,2026-11-01,2026-11,Sunday,False
+M2,M2-0251,Bus fare,60.0,Transport,2026-11-02,2026-11,Monday,False
+M2,M2-0253,Movie ticket,530.0,Other,2026-11-02,2026-11,Monday,False
+M2,M2-0245,Biryani,65.0,Food,2026-11-02,2026-11,Monday,False
+M2,M2-0252,Uber ride,95.0,Transport,2026-11-02,2026-11,Monday,False
+M2,M2-0247,Biryani,85.0,Food,2026-11-02,2026-11,Monday,False
+M2,M2-0249,Breakfast,65.0,Food,2026-11-02,2026-11,Monday,False
+M2,M2-0248,Breakfast,180.0,Food,2026-11-02,2026-11,Monday,False
+M2,M2-0246,Tea and snacks,230.0,Food,2026-11-02,2026-11,Monday,False
+M2,M2-0250,Cng to campus,70.0,Transport,2026-11-02,2026-11,Monday,False
+M2,M2-0254,Uber ride,120.0,Transport,2026-11-03,2026-11,Tuesday,False
+M2,M2-0255,Stationery,360.0,Education,2026-11-03,2026-11,Tuesday,False
+M2,M2-0257,Rickshaw,170.0,Transport,2026-11-04,2026-11,Wednesday,False
+M2,M2-0259,Metro rail,145.0,Transport,2026-11-04,2026-11,Wednesday,False
+M2,M2-0256,Lunch at canteen,70.0,Food,2026-11-04,2026-11,Wednesday,False
+M2,M2-0258,Uber ride,85.0,Transport,2026-11-04,2026-11,Wednesday,False
+M2,M2-0261,Photocopy,165.0,Education,2026-11-05,2026-11,Thursday,False
+M2,M2-0260,Uber ride,190.0,Transport,2026-11-05,2026-11,Thursday,False
+M2,M2-0262,Breakfast,220.0,Food,2026-11-06,2026-11,Friday,True
+M2,M2-0263,Fuchka with friends,190.0,Food,2026-11-06,2026-11,Friday,True
+M2,M2-0264,Breakfast,110.0,Food,2026-11-06,2026-11,Friday,True
+M2,M2-0265,Cng to campus,75.0,Transport,2026-11-06,2026-11,Friday,True
+M2,M2-0266,Rickshaw,70.0,Transport,2026-11-07,2026-11,Saturday,True
+M2,M2-0267,Bus fare,80.0,Transport,2026-11-08,2026-11,Sunday,False
+M2,M2-0268,Gift for friend,95.0,Other,2026-11-08,2026-11,Sunday,False
+M2,M2-0269,Fuchka with friends,65.0,Food,2026-11-09,2026-11,Monday,False
+M2,M2-0272,Cng to campus,55.0,Transport,2026-11-10,2026-11,Tuesday,False
+M2,M2-0273,Stationery,285.0,Education,2026-11-10,2026-11,Tuesday,False
+M2,M2-0274,Python book,70.0,Education,2026-11-10,2026-11,Tuesday,False
+M2,M2-0271,Uber ride,35.0,Transport,2026-11-10,2026-11,Tuesday,False
+M2,M2-0275,Medicine,535.0,Other,2026-11-10,2026-11,Tuesday,False
+M2,M2-0270,Biryani,50.0,Food,2026-11-10,2026-11,Tuesday,False
+M2,M2-0276,Breakfast,150.0,Food,2026-11-11,2026-11,Wednesday,False
+M2,M2-0279,Biryani,160.0,Food,2026-11-12,2026-11,Thursday,False
+M2,M2-0278,Coffee,55.0,Food,2026-11-12,2026-11,Thursday,False
+M2,M2-0283,Lab manual,545.0,Education,2026-11-13,2026-11,Friday,True
+M2,M2-0280,Lunch at canteen,80.0,Food,2026-11-13,2026-11,Friday,True
+M2,M2-0282,Cng to campus,70.0,Transport,2026-11-13,2026-11,Friday,True
+M2,M2-0284,Dinner outside,70.0,Food,2026-11-14,2026-11,Saturday,True
+M2,M2-0285,Biryani,100.0,Food,2026-11-14,2026-11,Saturday,True
+M2,M2-0286,Uber ride,130.0,Transport,2026-11-14,2026-11,Saturday,True
+M2,M2-0288,Bus fare,40.0,Transport,2026-11-15,2026-11,Sunday,False
+M2,M2-0287,Coffee,60.0,Food,2026-11-15,2026-11,Sunday,False
+M2,M2-0289,Uber ride,120.0,Transport,2026-11-15,2026-11,Sunday,False
+M2,M2-0295,Gift for friend,430.0,Other,2026-11-16,2026-11,Monday,False
+M2,M2-0292,Metro rail,45.0,Transport,2026-11-16,2026-11,Monday,False
+M2,M2-0293,Online course,65.0,Education,2026-11-16,2026-11,Monday,False
+M2,M2-0291,Rickshaw,45.0,Transport,2026-11-16,2026-11,Monday,False
+M2,M2-0294,Printing notes,395.0,Education,2026-11-16,2026-11,Monday,False
+M2,M2-0296,Breakfast,45.0,Food,2026-11-17,2026-11,Tuesday,False
+M2,M2-0298,Bus fare,75.0,Transport,2026-11-17,2026-11,Tuesday,False
+M2,M2-0297,Cng to campus,165.0,Transport,2026-11-17,2026-11,Tuesday,False
+M2,M2-0300,Uber ride,75.0,Transport,2026-11-18,2026-11,Wednesday,False
+M2,M2-0299,Tea and snacks,80.0,Food,2026-11-18,2026-11,Wednesday,False
+M2,M2-0302,Uber ride,65.0,Transport,2026-11-19,2026-11,Thursday,False
+M2,M2-0303,Cng to campus,165.0,Transport,2026-11-19,2026-11,Thursday,False
+M2,M2-0305,Dinner outside,60.0,Food,2026-11-20,2026-11,Friday,True
+M2,M2-0304,Coffee,205.0,Food,2026-11-20,2026-11,Friday,True
+M2,M2-0306,Breakfast,155.0,Food,2026-11-20,2026-11,Friday,True
+M2,M2-0307,Coffee,125.0,Food,2026-11-21,2026-11,Saturday,True
+M2,M2-0308,Rickshaw,200.0,Transport,2026-11-21,2026-11,Saturday,True
+M2,M2-0309,Medicine,510.0,Other,2026-11-21,2026-11,Saturday,True
+M2,M2-0314,Photocopy,410.0,Education,2026-11-22,2026-11,Sunday,False
+M2,M2-0311,Metro rail,50.0,Transport,2026-11-22,2026-11,Sunday,False
+M2,M2-0313,Electricity share,325.0,Bills,2026-11-22,2026-11,Sunday,False
+M2,M2-0312,Metro rail,40.0,Transport,2026-11-22,2026-11,Sunday,False
+M2,M2-0310,Breakfast,85.0,Food,2026-11-22,2026-11,Sunday,False
+M2,M2-0316,Uber ride,150.0,Transport,2026-11-23,2026-11,Monday,False
+M2,M2-0318,Rickshaw,120.0,Transport,2026-11-23,2026-11,Monday,False
+M2,M2-0320,Lab manual,120.0,Education,2026-11-23,2026-11,Monday,False
+M2,M2-0315,Coffee,115.0,Food,2026-11-23,2026-11,Monday,False
+M2,M2-0317,Uber ride,65.0,Transport,2026-11-23,2026-11,Monday,False
+M2,M2-0319,Stationery,160.0,Education,2026-11-23,2026-11,Monday,False
+M2,M2-0323,Coffee,150.0,Food,2026-11-24,2026-11,Tuesday,False
+M2,M2-0325,Bus fare,220.0,Transport,2026-11-24,2026-11,Tuesday,False
+M2,M2-0324,Uber ride,45.0,Transport,2026-11-24,2026-11,Tuesday,False
+M2,M2-0322,Dinner outside,35.0,Food,2026-11-24,2026-11,Tuesday,False
+M2,M2-0327,Cng to campus,80.0,Transport,2026-11-25,2026-11,Wednesday,False
+M2,M2-0331,Uber ride,65.0,Transport,2026-11-26,2026-11,Thursday,False
+M2,M2-0333,Mobile recharge,290.0,Bills,2026-11-26,2026-11,Thursday,False
+M2,M2-0330,Rickshaw,40.0,Transport,2026-11-26,2026-11,Thursday,False
+M2,M2-0329,Dinner outside,35.0,Food,2026-11-26,2026-11,Thursday,False
+M2,M2-0328,Dinner outside,160.0,Food,2026-11-26,2026-11,Thursday,False
+M2,M2-0332,Metro rail,85.0,Transport,2026-11-26,2026-11,Thursday,False
+M2,M2-0335,Breakfast,280.0,Food,2026-11-27,2026-11,Friday,True
+M2,M2-0334,Dinner outside,150.0,Food,2026-11-27,2026-11,Friday,True
+M2,M2-0336,Dinner outside,120.0,Food,2026-11-27,2026-11,Friday,True
+M2,M2-0339,Biryani,90.0,Food,2026-11-28,2026-11,Saturday,True
+M2,M2-0338,Breakfast,70.0,Food,2026-11-28,2026-11,Saturday,True
+M2,M2-0341,Photocopy,90.0,Education,2026-11-28,2026-11,Saturday,True
+M2,M2-0340,Uber ride,35.0,Transport,2026-11-28,2026-11,Saturday,True
+M2,M2-0343,Breakfast,160.0,Food,2026-11-29,2026-11,Sunday,False
+M2,M2-0342,Coffee,85.0,Food,2026-11-29,2026-11,Sunday,False
+M2,M2-0346,Metro rail,145.0,Transport,2026-11-30,2026-11,Monday,False
+M2,M2-0344,Breakfast,155.0,Food,2026-11-30,2026-11,Monday,False
+M2,M2-0345,Lunch at canteen,195.0,Food,2026-11-30,2026-11,Monday,False
+M2,M2-0347,Online course,205.0,Education,2026-11-30,2026-11,Monday,False
+M3,M3-0001,Online course,170.0,Education,2026-09-01,2026-09,Tuesday,False
+M3,M3-0003,Breakfast,50.0,Food,2026-09-02,2026-09,Wednesday,False
+M3,M3-0006,Lab manual,175.0,Education,2026-09-02,2026-09,Wednesday,False
+M3,M3-0004,Dinner outside,215.0,Food,2026-09-02,2026-09,Wednesday,False
+M3,M3-0002,Coffee,235.0,Food,2026-09-02,2026-09,Wednesday,False
+M3,M3-0005,Uber ride,180.0,Transport,2026-09-02,2026-09,Wednesday,False
+M3,M3-0007,Breakfast,75.0,Food,2026-09-03,2026-09,Thursday,False
+M3,M3-0008,Metro rail,95.0,Transport,2026-09-03,2026-09,Thursday,False
+M3,M3-0010,Biryani,90.0,Food,2026-09-04,2026-09,Friday,True
+M3,M3-0009,Tea and snacks,40.0,Food,2026-09-04,2026-09,Friday,True
+M3,M3-0012,Biryani,50.0,Food,2026-09-05,2026-09,Saturday,True
+M3,M3-0013,Game top-up,720.0,Other,2026-09-05,2026-09,Saturday,True
+M3,M3-0011,Fuchka with friends,30.0,Food,2026-09-05,2026-09,Saturday,True
+M3,M3-0017,Uber ride,110.0,Transport,2026-09-06,2026-09,Sunday,False
+M3,M3-0015,Lunch at canteen,45.0,Food,2026-09-06,2026-09,Sunday,False
+M3,M3-0014,Fuchka with friends,155.0,Food,2026-09-06,2026-09,Sunday,False
+M3,M3-0016,Tea and snacks,135.0,Food,2026-09-06,2026-09,Sunday,False
+M3,M3-0019,Cng to campus,175.0,Transport,2026-09-07,2026-09,Monday,False
+M3,M3-0021,Stationery,505.0,Education,2026-09-07,2026-09,Monday,False
+M3,M3-0020,Rickshaw,90.0,Transport,2026-09-07,2026-09,Monday,False
+M3,M3-0022,Lunch at canteen,105.0,Food,2026-09-08,2026-09,Tuesday,False
+M3,M3-0023,Printing notes,170.0,Education,2026-09-08,2026-09,Tuesday,False
+M3,M3-0025,Fuchka with friends,150.0,Food,2026-09-09,2026-09,Wednesday,False
+M3,M3-0024,Coffee,220.0,Food,2026-09-09,2026-09,Wednesday,False
+M3,M3-0028,T-shirt,600.0,Other,2026-09-10,2026-09,Thursday,False
+M3,M3-0026,Tea and snacks,80.0,Food,2026-09-10,2026-09,Thursday,False
+M3,M3-0027,Printing notes,140.0,Education,2026-09-10,2026-09,Thursday,False
+M3,M3-0029,Breakfast,70.0,Food,2026-09-11,2026-09,Friday,True
+M3,M3-0031,Dinner outside,40.0,Food,2026-09-12,2026-09,Saturday,True
+M3,M3-0030,Tea and snacks,95.0,Food,2026-09-12,2026-09,Saturday,True
+M3,M3-0032,Biryani,115.0,Food,2026-09-12,2026-09,Saturday,True
+M3,M3-0033,Coffee,90.0,Food,2026-09-12,2026-09,Saturday,True
+M3,M3-0034,Biryani,60.0,Food,2026-09-13,2026-09,Sunday,False
+M3,M3-0035,Fuchka with friends,100.0,Food,2026-09-14,2026-09,Monday,False
+M3,M3-0036,Cng to campus,55.0,Transport,2026-09-14,2026-09,Monday,False
+M3,M3-0038,Cng to campus,65.0,Transport,2026-09-15,2026-09,Tuesday,False
+M3,M3-0037,Breakfast,130.0,Food,2026-09-15,2026-09,Tuesday,False
+M3,M3-0039,Uber ride,195.0,Transport,2026-09-15,2026-09,Tuesday,False
+M3,M3-0040,Tea and snacks,30.0,Food,2026-09-16,2026-09,Wednesday,False
+M3,M3-0042,Online course,120.0,Education,2026-09-16,2026-09,Wednesday,False
+M3,M3-0043,Tea and snacks,110.0,Food,2026-09-18,2026-09,Friday,True
+M3,M3-0044,Lab manual,210.0,Education,2026-09-18,2026-09,Friday,True
+M3,M3-0048,Medicine,325.0,Other,2026-09-19,2026-09,Saturday,True
+M3,M3-0047,Bus fare,195.0,Transport,2026-09-19,2026-09,Saturday,True
+M3,M3-0046,Fuchka with friends,60.0,Food,2026-09-19,2026-09,Saturday,True
+M3,M3-0045,Dinner outside,70.0,Food,2026-09-19,2026-09,Saturday,True
+M3,M3-0050,Cng to campus,90.0,Transport,2026-09-20,2026-09,Sunday,False
+M3,M3-0053,Photocopy,40.0,Education,2026-09-20,2026-09,Sunday,False
+M3,M3-0049,Fuchka with friends,85.0,Food,2026-09-20,2026-09,Sunday,False
+M3,M3-0051,Metro rail,60.0,Transport,2026-09-20,2026-09,Sunday,False
+M3,M3-0052,Rickshaw,50.0,Transport,2026-09-20,2026-09,Sunday,False
+M3,M3-0054,Tea and snacks,35.0,Food,2026-09-21,2026-09,Monday,False
+M3,M3-0055,Tea and snacks,140.0,Food,2026-09-21,2026-09,Monday,False
+M3,M3-0057,Lab manual,250.0,Education,2026-09-22,2026-09,Tuesday,False
+M3,M3-0056,Lunch at canteen,95.0,Food,2026-09-22,2026-09,Tuesday,False
+M3,M3-0058,Fuchka with friends,165.0,Food,2026-09-23,2026-09,Wednesday,False
+M3,M3-0059,Biryani,110.0,Food,2026-09-23,2026-09,Wednesday,False
+M3,M3-0061,Stationery,115.0,Education,2026-09-24,2026-09,Thursday,False
+M3,M3-0060,Rickshaw,60.0,Transport,2026-09-24,2026-09,Thursday,False
+M3,M3-0064,Uber ride,170.0,Transport,2026-09-25,2026-09,Friday,True
+M3,M3-0063,Fuchka with friends,45.0,Food,2026-09-25,2026-09,Friday,True
+M3,M3-0065,Mobile recharge,505.0,Bills,2026-09-25,2026-09,Friday,True
+M3,M3-0066,Photocopy,435.0,Education,2026-09-25,2026-09,Friday,True
+M3,M3-0062,Fuchka with friends,110.0,Food,2026-09-25,2026-09,Friday,True
+M3,M3-0067,Stationery,175.0,Education,2026-09-25,2026-09,Friday,True
+M3,M3-0068,Breakfast,135.0,Food,2026-09-26,2026-09,Saturday,True
+M3,M3-0069,Lunch at canteen,90.0,Food,2026-09-26,2026-09,Saturday,True
+M3,M3-0072,Metro rail,25.0,Transport,2026-09-27,2026-09,Sunday,False
+M3,M3-0075,Movie ticket,655.0,Other,2026-09-27,2026-09,Sunday,False
+M3,M3-0074,Lab manual,135.0,Education,2026-09-27,2026-09,Sunday,False
+M3,M3-0073,Photocopy,315.0,Education,2026-09-27,2026-09,Sunday,False
+M3,M3-0071,Lunch at canteen,55.0,Food,2026-09-27,2026-09,Sunday,False
+M3,M3-0070,Tea and snacks,60.0,Food,2026-09-27,2026-09,Sunday,False
+M3,M3-0078,Breakfast,60.0,Food,2026-09-28,2026-09,Monday,False
+M3,M3-0079,Bus fare,50.0,Transport,2026-09-28,2026-09,Monday,False
+M3,M3-0077,Fuchka with friends,115.0,Food,2026-09-28,2026-09,Monday,False
+M3,M3-0076,Breakfast,65.0,Food,2026-09-28,2026-09,Monday,False
+M3,M3-0080,Coffee,115.0,Food,2026-09-29,2026-09,Tuesday,False
+M3,M3-0081,Uber ride,45.0,Transport,2026-09-29,2026-09,Tuesday,False
+M3,M3-0082,Breakfast,155.0,Food,2026-09-30,2026-09,Wednesday,False
+M3,M3-0084,Photocopy,235.0,Education,2026-09-30,2026-09,Wednesday,False
+M3,M3-0083,Uber ride,105.0,Transport,2026-09-30,2026-09,Wednesday,False
+M3,M3-0086,Bus fare,60.0,Transport,2026-10-01,2026-10,Thursday,False
+M3,M3-0085,Fuchka with friends,50.0,Food,2026-10-01,2026-10,Thursday,False
+M3,M3-0087,Online course,210.0,Education,2026-10-01,2026-10,Thursday,False
+M3,M3-0088,Dinner outside,50.0,Food,2026-10-02,2026-10,Friday,True
+M3,M3-0090,Python book,160.0,Education,2026-10-02,2026-10,Friday,True
+M3,M3-0089,Printing notes,50.0,Education,2026-10-02,2026-10,Friday,True
+M3,M3-0093,Stationery,280.0,Education,2026-10-03,2026-10,Saturday,True
+M3,M3-0092,Fuchka with friends,80.0,Food,2026-10-03,2026-10,Saturday,True
+M3,M3-0091,Tea and snacks,40.0,Food,2026-10-03,2026-10,Saturday,True
+M3,M3-0096,Bus fare,155.0,Transport,2026-10-04,2026-10,Sunday,False
+M3,M3-0094,Coffee,180.0,Food,2026-10-04,2026-10,Sunday,False
+M3,M3-0095,Tea and snacks,105.0,Food,2026-10-04,2026-10,Sunday,False
+M3,M3-0098,Lab manual,265.0,Education,2026-10-04,2026-10,Sunday,False
+M3,M3-0097,Photocopy,430.0,Education,2026-10-04,2026-10,Sunday,False
+M3,M3-0099,Lunch at canteen,135.0,Food,2026-10-05,2026-10,Monday,False
+M3,M3-0100,Tea and snacks,50.0,Food,2026-10-05,2026-10,Monday,False
+M3,M3-0101,Lunch at canteen,85.0,Food,2026-10-05,2026-10,Monday,False
+M3,M3-0104,Tea and snacks,150.0,Food,2026-10-06,2026-10,Tuesday,False
+M3,M3-0102,Breakfast,165.0,Food,2026-10-06,2026-10,Tuesday,False
+M3,M3-0105,Metro rail,75.0,Transport,2026-10-06,2026-10,Tuesday,False
+M3,M3-0103,Tea and snacks,45.0,Food,2026-10-06,2026-10,Tuesday,False
+M3,M3-0108,Python book,325.0,Education,2026-10-07,2026-10,Wednesday,False
+M3,M3-0106,Lab manual,580.0,Education,2026-10-07,2026-10,Wednesday,False
+M3,M3-0107,Lab manual,675.0,Education,2026-10-07,2026-10,Wednesday,False
+M3,M3-0110,Breakfast,165.0,Food,2026-10-08,2026-10,Thursday,False
+M3,M3-0112,Fuchka with friends,100.0,Food,2026-10-08,2026-10,Thursday,False
+M3,M3-0113,Uber ride,60.0,Transport,2026-10-08,2026-10,Thursday,False
+M3,M3-0109,Unknown,35.0,Food,2026-10-08,2026-10,Thursday,False
+M3,M3-0111,Lunch at canteen,75.0,Food,2026-10-08,2026-10,Thursday,False
+M3,M3-0114,Tea and snacks,80.0,Food,2026-10-09,2026-10,Friday,True
+M3,M3-0115,Coffee,35.0,Food,2026-10-09,2026-10,Friday,True
+M3,M3-0117,Fuchka with friends,125.0,Food,2026-10-09,2026-10,Friday,True
+M3,M3-0116,Tea and snacks,60.0,Food,2026-10-09,2026-10,Friday,True
+M3,M3-0119,Metro rail,155.0,Transport,2026-10-10,2026-10,Saturday,True
+M3,M3-0121,Uber ride,230.0,Transport,2026-10-11,2026-10,Sunday,False
+M3,M3-0122,Online course,30.0,Education,2026-10-11,2026-10,Sunday,False
+M3,M3-0123,Fuchka with friends,105.0,Food,2026-10-12,2026-10,Monday,False
+M3,M3-0125,Bus fare,210.0,Transport,2026-10-13,2026-10,Tuesday,False
+M3,M3-0124,Dinner outside,155.0,Food,2026-10-13,2026-10,Tuesday,False
+M3,M3-0128,Metro rail,35.0,Transport,2026-10-14,2026-10,Wednesday,False
+M3,M3-0126,Dinner outside,170.0,Food,2026-10-14,2026-10,Wednesday,False
+M3,M3-0127,Lunch at canteen,110.0,Food,2026-10-14,2026-10,Wednesday,False
+M3,M3-0129,Unknown,30.0,Transport,2026-10-14,2026-10,Wednesday,False
+M3,M3-0130,Movie ticket,490.0,Other,2026-10-14,2026-10,Wednesday,False
+M3,M3-0131,Breakfast,35.0,Food,2026-10-15,2026-10,Thursday,False
+M3,M3-0132,Uber ride,100.0,Transport,2026-10-15,2026-10,Thursday,False
+M3,M3-0135,T-shirt,425.0,Other,2026-10-17,2026-10,Saturday,True
+M3,M3-0133,Fuchka with friends,75.0,Food,2026-10-17,2026-10,Saturday,True
+M3,M3-0134,Fuchka with friends,250.0,Food,2026-10-17,2026-10,Saturday,True
+M3,M3-0136,Unknown,220.0,Other,2026-10-17,2026-10,Saturday,True
+M3,M3-0141,Lab manual,375.0,Education,2026-10-18,2026-10,Sunday,False
+M3,M3-0137,Fuchka with friends,70.0,Food,2026-10-18,2026-10,Sunday,False
+M3,M3-0140,Rickshaw,55.0,Transport,2026-10-18,2026-10,Sunday,False
+M3,M3-0138,Rickshaw,55.0,Transport,2026-10-18,2026-10,Sunday,False
+M3,M3-0139,Metro rail,45.0,Transport,2026-10-18,2026-10,Sunday,False
+M3,M3-0143,Lunch at canteen,120.0,Food,2026-10-19,2026-10,Monday,False
+M3,M3-0144,Coffee,85.0,Food,2026-10-19,2026-10,Monday,False
+M3,M3-0142,Coffee,65.0,Food,2026-10-19,2026-10,Monday,False
+M3,M3-0146,Tea and snacks,65.0,Food,2026-10-19,2026-10,Monday,False
+M3,M3-0148,Tea and snacks,60.0,Food,2026-10-21,2026-10,Wednesday,False
+M3,M3-0149,Biryani,115.0,Food,2026-10-21,2026-10,Wednesday,False
+M3,M3-0147,Breakfast,55.0,Food,2026-10-21,2026-10,Wednesday,False
+M3,M3-0150,Fuchka with friends,195.0,Food,2026-10-22,2026-10,Thursday,False
+M3,M3-0151,Lab manual,130.0,Education,2026-10-23,2026-10,Friday,True
+M3,M3-0152,Lab manual,170.0,Education,2026-10-23,2026-10,Friday,True
+M3,M3-0153,Haircut,990.0,Other,2026-10-23,2026-10,Friday,True
+M3,M3-0154,Haircut,330.0,Other,2026-10-23,2026-10,Friday,True
+M3,M3-0155,Rickshaw,75.0,Transport,2026-10-24,2026-10,Saturday,True
+M3,M3-0156,Biryani,60.0,Food,2026-10-26,2026-10,Monday,False
+M3,M3-0157,Breakfast,80.0,Food,2026-10-27,2026-10,Tuesday,False
+M3,M3-0158,Coffee,190.0,Food,2026-10-27,2026-10,Tuesday,False
+M3,M3-0161,Tea and snacks,140.0,Food,2026-10-28,2026-10,Wednesday,False
+M3,M3-0160,Dinner outside,135.0,Food,2026-10-28,2026-10,Wednesday,False
+M3,M3-0162,Fuchka with friends,40.0,Food,2026-10-29,2026-10,Thursday,False
+M3,M3-0163,Fuchka with friends,45.0,Food,2026-10-29,2026-10,Thursday,False
+M3,M3-0164,Coffee,180.0,Food,2026-10-30,2026-10,Friday,True
+M3,M3-0165,Uber ride,95.0,Transport,2026-10-31,2026-10,Saturday,True
+M3,M3-0166,Coffee,140.0,Food,2026-11-01,2026-11,Sunday,False
+M3,M3-0168,Stationery,185.0,Education,2026-11-01,2026-11,Sunday,False
+M3,M3-0167,Python book,380.0,Education,2026-11-01,2026-11,Sunday,False
+M3,M3-0170,Stationery,115.0,Education,2026-11-02,2026-11,Monday,False
+M3,M3-0169,Uber ride,160.0,Transport,2026-11-02,2026-11,Monday,False
+M3,M3-0171,Fuchka with friends,80.0,Food,2026-11-03,2026-11,Tuesday,False
+M3,M3-0174,Haircut,700.0,Other,2026-11-06,2026-11,Friday,True
+M3,M3-0172,Biryani,80.0,Food,2026-11-06,2026-11,Friday,True
+M3,M3-0173,Stationery,105.0,Education,2026-11-06,2026-11,Friday,True
+M3,M3-0176,Printing notes,110.0,Education,2026-11-07,2026-11,Saturday,True
+M3,M3-0175,Biryani,105.0,Food,2026-11-07,2026-11,Saturday,True
+M3,M3-0179,Online course,445.0,Education,2026-11-08,2026-11,Sunday,False
+M3,M3-0180,Python book,340.0,Education,2026-11-08,2026-11,Sunday,False
+M3,M3-0177,Fuchka with friends,135.0,Food,2026-11-08,2026-11,Sunday,False
+M3,M3-0178,Coffee,185.0,Food,2026-11-08,2026-11,Sunday,False
+M3,M3-0182,Coffee,180.0,Food,2026-11-09,2026-11,Monday,False
+M3,M3-0185,Stationery,325.0,Education,2026-11-09,2026-11,Monday,False
+M3,M3-0184,Cng to campus,55.0,Transport,2026-11-09,2026-11,Monday,False
+M3,M3-0186,Python book,220.0,Education,2026-11-09,2026-11,Monday,False
+M3,M3-0181,Dinner outside,145.0,Food,2026-11-09,2026-11,Monday,False
+M3,M3-0183,Dinner outside,60.0,Food,2026-11-09,2026-11,Monday,False
+M3,M3-0188,Cng to campus,75.0,Transport,2026-11-10,2026-11,Tuesday,False
+M3,M3-0187,Coffee,115.0,Food,2026-11-10,2026-11,Tuesday,False
+M3,M3-0189,Printing notes,440.0,Education,2026-11-10,2026-11,Tuesday,False
+M3,M3-0192,Photocopy,345.0,Education,2026-11-11,2026-11,Wednesday,False
+M3,M3-0191,Cng to campus,130.0,Transport,2026-11-11,2026-11,Wednesday,False
+M3,M3-0190,Dinner outside,70.0,Food,2026-11-11,2026-11,Wednesday,False
+M3,M3-0194,Uber ride,50.0,Transport,2026-11-12,2026-11,Thursday,False
+M3,M3-0195,Python book,165.0,Education,2026-11-12,2026-11,Thursday,False
+M3,M3-0193,Lunch at canteen,170.0,Food,2026-11-12,2026-11,Thursday,False
+M3,M3-0196,Python book,265.0,Education,2026-11-12,2026-11,Thursday,False
+M3,M3-0201,Photocopy,385.0,Education,2026-11-13,2026-11,Friday,True
+M3,M3-0200,Cng to campus,130.0,Transport,2026-11-13,2026-11,Friday,True
+M3,M3-0202,Online course,60.0,Education,2026-11-13,2026-11,Friday,True
+M3,M3-0199,Coffee,225.0,Food,2026-11-13,2026-11,Friday,True
+M3,M3-0198,Biryani,65.0,Food,2026-11-13,2026-11,Friday,True
+M3,M3-0197,Breakfast,105.0,Food,2026-11-13,2026-11,Friday,True
+M3,M3-0203,Fuchka with friends,185.0,Food,2026-11-14,2026-11,Saturday,True
+M3,M3-0206,Stationery,135.0,Education,2026-11-15,2026-11,Sunday,False
+M3,M3-0204,Coffee,175.0,Food,2026-11-15,2026-11,Sunday,False
+M3,M3-0209,Bus fare,95.0,Transport,2026-11-16,2026-11,Monday,False
+M3,M3-0207,Breakfast,110.0,Food,2026-11-16,2026-11,Monday,False
+M3,M3-0208,Dinner outside,40.0,Food,2026-11-16,2026-11,Monday,False
+M3,M3-0210,Metro rail,70.0,Transport,2026-11-17,2026-11,Tuesday,False
+M3,M3-0211,Printing notes,140.0,Education,2026-11-17,2026-11,Tuesday,False
+M3,M3-0214,Online course,170.0,Education,2026-11-18,2026-11,Wednesday,False
+M3,M3-0212,Uber ride,130.0,Transport,2026-11-18,2026-11,Wednesday,False
+M3,M3-0213,Stationery,85.0,Education,2026-11-18,2026-11,Wednesday,False
+M3,M3-0216,Unknown,510.0,Education,2026-11-19,2026-11,Thursday,False
+M3,M3-0218,Photocopy,250.0,Education,2026-11-19,2026-11,Thursday,False
+M3,M3-0217,Printing notes,420.0,Education,2026-11-19,2026-11,Thursday,False
+M3,M3-0215,Coffee,230.0,Food,2026-11-19,2026-11,Thursday,False
+M3,M3-0219,Lunch at canteen,65.0,Food,2026-11-20,2026-11,Friday,True
+M3,M3-0221,Lab manual,505.0,Education,2026-11-21,2026-11,Saturday,True
+M3,M3-0223,Online course,25.0,Education,2026-11-21,2026-11,Saturday,True
+M3,M3-0222,Lab manual,440.0,Education,2026-11-21,2026-11,Saturday,True
+M3,M3-0224,Dinner outside,120.0,Food,2026-11-22,2026-11,Sunday,False
+M3,M3-0225,Coffee,75.0,Food,2026-11-22,2026-11,Sunday,False
+M3,M3-0226,Biryani,30.0,Food,2026-11-22,2026-11,Sunday,False
+M3,M3-0227,Python book,280.0,Education,2026-11-22,2026-11,Sunday,False
+M3,M3-0228,Lunch at canteen,65.0,Food,2026-11-23,2026-11,Monday,False
+M3,M3-0229,Lab manual,350.0,Education,2026-11-23,2026-11,Monday,False
+M3,M3-0230,Python book,235.0,Education,2026-11-23,2026-11,Monday,False
+M3,M3-0231,Lab manual,95.0,Education,2026-11-23,2026-11,Monday,False
+M3,M3-0234,Photocopy,215.0,Education,2026-11-24,2026-11,Tuesday,False
+M3,M3-0232,Breakfast,140.0,Food,2026-11-24,2026-11,Tuesday,False
+M3,M3-0233,Bus fare,50.0,Transport,2026-11-24,2026-11,Tuesday,False
+M3,M3-0235,Python book,290.0,Education,2026-11-25,2026-11,Wednesday,False
+M3,M3-0236,Photocopy,200.0,Education,2026-11-25,2026-11,Wednesday,False
+M3,M3-0240,Stationery,145.0,Education,2026-11-27,2026-11,Friday,True
+M3,M3-0241,Stationery,145.0,Education,2026-11-27,2026-11,Friday,True
+M3,M3-0239,Breakfast,165.0,Food,2026-11-27,2026-11,Friday,True
+M3,M3-0238,Biryani,110.0,Food,2026-11-27,2026-11,Friday,True
+M3,M3-0237,Fuchka with friends,135.0,Food,2026-11-27,2026-11,Friday,True
+M3,M3-0245,Python book,135.0,Education,2026-11-28,2026-11,Saturday,True
+M3,M3-0243,Dinner outside,95.0,Food,2026-11-28,2026-11,Saturday,True
+M3,M3-0242,Lunch at canteen,190.0,Food,2026-11-28,2026-11,Saturday,True
+M3,M3-0244,Python book,220.0,Education,2026-11-28,2026-11,Saturday,True
+M3,M3-0246,Lunch at canteen,150.0,Food,2026-11-29,2026-11,Sunday,False
+M3,M3-0247,Lunch at canteen,95.0,Food,2026-11-29,2026-11,Sunday,False
+M3,M3-0248,Internet bill,180.0,Bills,2026-11-29,2026-11,Sunday,False
+M3,M3-0253,Photocopy,465.0,Education,2026-11-30,2026-11,Monday,False
+M3,M3-0250,Dinner outside,95.0,Food,2026-11-30,2026-11,Monday,False
+M3,M3-0252,Photocopy,310.0,Education,2026-11-30,2026-11,Monday,False
+M3,M3-0254,Photocopy,75.0,Education,2026-11-30,2026-11,Monday,False
+M3,M3-0249,Dinner outside,70.0,Food,2026-11-30,2026-11,Monday,False
+M3,M3-0251,Metro rail,30.0,Transport,2026-11-30,2026-11,Monday,False
+M4,M4-0001,Dinner outside,55.0,Food,2026-09-01,2026-09,Tuesday,False
+M4,M4-0002,Biryani,60.0,Food,2026-09-01,2026-09,Tuesday,False
+M4,M4-0003,Lunch at canteen,95.0,Food,2026-09-01,2026-09,Tuesday,False
+M4,M4-0005,Rickshaw,135.0,Transport,2026-09-02,2026-09,Wednesday,False
+M4,M4-0006,Medicine,390.0,Other,2026-09-02,2026-09,Wednesday,False
+M4,M4-0011,Uber ride,125.0,Transport,2026-09-03,2026-09,Thursday,False
+M4,M4-0008,Tea and snacks,170.0,Food,2026-09-03,2026-09,Thursday,False
+M4,M4-0009,Breakfast,175.0,Food,2026-09-03,2026-09,Thursday,False
+M4,M4-0010,Lunch at canteen,200.0,Food,2026-09-03,2026-09,Thursday,False
+M4,M4-0012,Metro rail,190.0,Transport,2026-09-03,2026-09,Thursday,False
+M4,M4-0007,Fuchka with friends,80.0,Food,2026-09-03,2026-09,Thursday,False
+M4,M4-0013,Lab manual,450.0,Education,2026-09-03,2026-09,Thursday,False
+M4,M4-0015,Lunch at canteen,70.0,Food,2026-09-04,2026-09,Friday,True
+M4,M4-0016,Coffee,130.0,Food,2026-09-04,2026-09,Friday,True
+M4,M4-0014,Fuchka with friends,35.0,Food,2026-09-04,2026-09,Friday,True
+M4,M4-0017,Stationery,195.0,Education,2026-09-04,2026-09,Friday,True
+M4,M4-0018,Coffee,100.0,Food,2026-09-05,2026-09,Saturday,True
+M4,M4-0020,Lunch at canteen,205.0,Food,2026-09-05,2026-09,Saturday,True
+M4,M4-0021,Biryani,40.0,Food,2026-09-05,2026-09,Saturday,True
+M4,M4-0022,Cng to campus,95.0,Transport,2026-09-05,2026-09,Saturday,True
+M4,M4-0019,Biryani,55.0,Food,2026-09-05,2026-09,Saturday,True
+M4,M4-0023,Movie ticket,310.0,Other,2026-09-05,2026-09,Saturday,True
+M4,M4-0027,Gift for friend,680.0,Other,2026-09-06,2026-09,Sunday,False
+M4,M4-0026,Bus fare,165.0,Transport,2026-09-06,2026-09,Sunday,False
+M4,M4-0028,Movie ticket,640.0,Other,2026-09-06,2026-09,Sunday,False
+M4,M4-0025,Lunch at canteen,40.0,Food,2026-09-06,2026-09,Sunday,False
+M4,M4-0024,Coffee,260.0,Food,2026-09-06,2026-09,Sunday,False
+M4,M4-0030,T-shirt,195.0,Other,2026-09-07,2026-09,Monday,False
+M4,M4-0029,Tea and snacks,150.0,Food,2026-09-07,2026-09,Monday,False
+M4,M4-0033,Bus fare,180.0,Transport,2026-09-08,2026-09,Tuesday,False
+M4,M4-0032,Bus fare,45.0,Transport,2026-09-08,2026-09,Tuesday,False
+M4,M4-0031,Breakfast,40.0,Food,2026-09-08,2026-09,Tuesday,False
+M4,M4-0034,Rickshaw,75.0,Transport,2026-09-08,2026-09,Tuesday,False
+M4,M4-0035,Tea and snacks,50.0,Food,2026-09-09,2026-09,Wednesday,False
+M4,M4-0037,Online course,125.0,Education,2026-09-09,2026-09,Wednesday,False
+M4,M4-0036,Bus fare,55.0,Transport,2026-09-09,2026-09,Wednesday,False
+M4,M4-0040,Fuchka with friends,60.0,Food,2026-09-10,2026-09,Thursday,False
+M4,M4-0041,Tea and snacks,130.0,Food,2026-09-10,2026-09,Thursday,False
+M4,M4-0042,Bus fare,130.0,Transport,2026-09-10,2026-09,Thursday,False
+M4,M4-0039,Fuchka with friends,80.0,Food,2026-09-10,2026-09,Thursday,False
+M4,M4-0038,Dinner outside,155.0,Food,2026-09-10,2026-09,Thursday,False
+M4,M4-0043,Electricity share,685.0,Bills,2026-09-10,2026-09,Thursday,False
+M4,M4-0048,Tea and snacks,40.0,Food,2026-09-11,2026-09,Friday,True
+M4,M4-0049,Movie ticket,460.0,Other,2026-09-11,2026-09,Friday,True
+M4,M4-0045,Dinner outside,150.0,Food,2026-09-11,2026-09,Friday,True
+M4,M4-0044,Breakfast,45.0,Food,2026-09-11,2026-09,Friday,True
+M4,M4-0046,Fuchka with friends,160.0,Food,2026-09-11,2026-09,Friday,True
+M4,M4-0047,Tea and snacks,70.0,Food,2026-09-11,2026-09,Friday,True
+M4,M4-0052,Biryani,65.0,Food,2026-09-12,2026-09,Saturday,True
+M4,M4-0051,Lunch at canteen,85.0,Food,2026-09-12,2026-09,Saturday,True
+M4,M4-0053,Fuchka with friends,40.0,Food,2026-09-12,2026-09,Saturday,True
+M4,M4-0054,Game top-up,355.0,Other,2026-09-12,2026-09,Saturday,True
+M4,M4-0050,Lunch at canteen,175.0,Food,2026-09-12,2026-09,Saturday,True
+M4,M4-0056,Uber ride,55.0,Transport,2026-09-13,2026-09,Sunday,False
+M4,M4-0055,Tea and snacks,35.0,Food,2026-09-13,2026-09,Sunday,False
+M4,M4-0058,Photocopy,330.0,Education,2026-09-13,2026-09,Sunday,False
+M4,M4-0057,Lab manual,270.0,Education,2026-09-13,2026-09,Sunday,False
+M4,M4-0059,Haircut,240.0,Other,2026-09-13,2026-09,Sunday,False
+M4,M4-0060,Haircut,155.0,Other,2026-09-13,2026-09,Sunday,False
+M4,M4-0064,Bus fare,30.0,Transport,2026-09-14,2026-09,Monday,False
+M4,M4-0061,Biryani,170.0,Food,2026-09-14,2026-09,Monday,False
+M4,M4-0062,Lunch at canteen,175.0,Food,2026-09-14,2026-09,Monday,False
+M4,M4-0065,T-shirt,860.0,Other,2026-09-14,2026-09,Monday,False
+M4,M4-0066,Movie ticket,390.0,Other,2026-09-14,2026-09,Monday,False
+M4,M4-0063,Lunch at canteen,80.0,Food,2026-09-14,2026-09,Monday,False
+M4,M4-0068,Uber ride,50.0,Transport,2026-09-15,2026-09,Tuesday,False
+M4,M4-0067,Lunch at canteen,120.0,Food,2026-09-15,2026-09,Tuesday,False
+M4,M4-0069,Tea and snacks,55.0,Food,2026-09-16,2026-09,Wednesday,False
+M4,M4-0070,Breakfast,190.0,Food,2026-09-16,2026-09,Wednesday,False
+M4,M4-0072,Coffee,95.0,Food,2026-09-16,2026-09,Wednesday,False
+M4,M4-0071,Fuchka with friends,45.0,Food,2026-09-16,2026-09,Wednesday,False
+M4,M4-0074,Movie ticket,340.0,Other,2026-09-17,2026-09,Thursday,False
+M4,M4-0073,Electricity share,350.0,Bills,2026-09-17,2026-09,Thursday,False
+M4,M4-0076,Tea and snacks,70.0,Food,2026-09-18,2026-09,Friday,True
+M4,M4-0077,Tea and snacks,150.0,Food,2026-09-18,2026-09,Friday,True
+M4,M4-0075,Lunch at canteen,45.0,Food,2026-09-18,2026-09,Friday,True
+M4,M4-0078,Dinner outside,200.0,Food,2026-09-18,2026-09,Friday,True
+M4,M4-0080,Biryani,85.0,Food,2026-09-19,2026-09,Saturday,True
+M4,M4-0083,Biryani,160.0,Food,2026-09-19,2026-09,Saturday,True
+M4,M4-0085,Stationery,145.0,Education,2026-09-19,2026-09,Saturday,True
+M4,M4-0079,Lunch at canteen,115.0,Food,2026-09-19,2026-09,Saturday,True
+M4,M4-0084,Fuchka with friends,170.0,Food,2026-09-19,2026-09,Saturday,True
+M4,M4-0082,Lunch at canteen,50.0,Food,2026-09-19,2026-09,Saturday,True
+M4,M4-0081,Fuchka with friends,115.0,Food,2026-09-19,2026-09,Saturday,True
+M4,M4-0087,Medicine,130.0,Other,2026-09-20,2026-09,Sunday,False
+M4,M4-0086,Lab manual,440.0,Education,2026-09-20,2026-09,Sunday,False
+M4,M4-0090,Breakfast,85.0,Food,2026-09-21,2026-09,Monday,False
+M4,M4-0089,Dinner outside,180.0,Food,2026-09-21,2026-09,Monday,False
+M4,M4-0088,Dinner outside,40.0,Food,2026-09-21,2026-09,Monday,False
+M4,M4-0095,Gift for friend,110.0,Other,2026-09-22,2026-09,Tuesday,False
+M4,M4-0092,Tea and snacks,120.0,Food,2026-09-22,2026-09,Tuesday,False
+M4,M4-0091,Fuchka with friends,120.0,Food,2026-09-22,2026-09,Tuesday,False
+M4,M4-0093,Gift for friend,175.0,Other,2026-09-22,2026-09,Tuesday,False
+M4,M4-0097,Fuchka with friends,155.0,Food,2026-09-23,2026-09,Wednesday,False
+M4,M4-0096,Dinner outside,50.0,Food,2026-09-23,2026-09,Wednesday,False
+M4,M4-0100,Medicine,60.0,Other,2026-09-23,2026-09,Wednesday,False
+M4,M4-0099,Uber ride,75.0,Transport,2026-09-23,2026-09,Wednesday,False
+M4,M4-0098,Fuchka with friends,70.0,Food,2026-09-23,2026-09,Wednesday,False
+M4,M4-0106,Electricity share,180.0,Bills,2026-09-24,2026-09,Thursday,False
+M4,M4-0101,Tea and snacks,60.0,Food,2026-09-24,2026-09,Thursday,False
+M4,M4-0105,Bus fare,60.0,Transport,2026-09-24,2026-09,Thursday,False
+M4,M4-0103,Fuchka with friends,200.0,Food,2026-09-24,2026-09,Thursday,False
+M4,M4-0102,Fuchka with friends,90.0,Food,2026-09-24,2026-09,Thursday,False
+M4,M4-0104,Metro rail,25.0,Transport,2026-09-24,2026-09,Thursday,False
+M4,M4-0107,Lunch at canteen,150.0,Food,2026-09-25,2026-09,Friday,True
+M4,M4-0111,Mobile recharge,410.0,Bills,2026-09-25,2026-09,Friday,True
+M4,M4-0109,Metro rail,135.0,Transport,2026-09-25,2026-09,Friday,True
+M4,M4-0110,Mobile recharge,305.0,Bills,2026-09-25,2026-09,Friday,True
+M4,M4-0108,Fuchka with friends,225.0,Food,2026-09-25,2026-09,Friday,True
+M4,M4-0116,Uber ride,25.0,Transport,2026-09-26,2026-09,Saturday,True
+M4,M4-0114,Biryani,130.0,Food,2026-09-26,2026-09,Saturday,True
+M4,M4-0112,Fuchka with friends,250.0,Food,2026-09-26,2026-09,Saturday,True
+M4,M4-0115,Biryani,170.0,Food,2026-09-26,2026-09,Saturday,True
+M4,M4-0118,Game top-up,555.0,Other,2026-09-27,2026-09,Sunday,False
+M4,M4-0117,Fuchka with friends,100.0,Food,2026-09-27,2026-09,Sunday,False
+M4,M4-0120,Mobile recharge,540.0,Bills,2026-09-28,2026-09,Monday,False
+M4,M4-0122,Printing notes,75.0,Education,2026-09-28,2026-09,Monday,False
+M4,M4-0121,Stationery,415.0,Education,2026-09-28,2026-09,Monday,False
+M4,M4-0119,Fuchka with friends,145.0,Food,2026-09-28,2026-09,Monday,False
+M4,M4-0123,Lunch at canteen,35.0,Food,2026-09-29,2026-09,Tuesday,False
+M4,M4-0127,Game top-up,465.0,Other,2026-09-30,2026-09,Wednesday,False
+M4,M4-0124,Tea and snacks,145.0,Food,2026-09-30,2026-09,Wednesday,False
+M4,M4-0125,Fuchka with friends,140.0,Food,2026-09-30,2026-09,Wednesday,False
+M4,M4-0126,T-shirt,85.0,Other,2026-09-30,2026-09,Wednesday,False
+M4,M4-0128,Cng to campus,30.0,Transport,2026-10-01,2026-10,Thursday,False
+M4,M4-0132,Dinner outside,70.0,Food,2026-10-02,2026-10,Friday,True
+M4,M4-0134,Fuchka with friends,240.0,Food,2026-10-02,2026-10,Friday,True
+M4,M4-0135,Metro rail,45.0,Transport,2026-10-02,2026-10,Friday,True
+M4,M4-0130,Lunch at canteen,125.0,Food,2026-10-02,2026-10,Friday,True
+M4,M4-0136,T-shirt,405.0,Other,2026-10-02,2026-10,Friday,True
+M4,M4-0133,Fuchka with friends,95.0,Food,2026-10-02,2026-10,Friday,True
+M4,M4-0131,Biryani,295.0,Food,2026-10-02,2026-10,Friday,True
+M4,M4-0139,Coffee,35.0,Food,2026-10-03,2026-10,Saturday,True
+M4,M4-0137,Dinner outside,190.0,Food,2026-10-03,2026-10,Saturday,True
+M4,M4-0138,Fuchka with friends,110.0,Food,2026-10-03,2026-10,Saturday,True
+M4,M4-0140,Uber ride,120.0,Transport,2026-10-03,2026-10,Saturday,True
+M4,M4-0141,Fuchka with friends,60.0,Food,2026-10-04,2026-10,Sunday,False
+M4,M4-0143,Coffee,180.0,Food,2026-10-04,2026-10,Sunday,False
+M4,M4-0142,Tea and snacks,215.0,Food,2026-10-04,2026-10,Sunday,False
+M4,M4-0144,Rickshaw,225.0,Transport,2026-10-04,2026-10,Sunday,False
+M4,M4-0145,Internet bill,620.0,Bills,2026-10-04,2026-10,Sunday,False
+M4,M4-0147,Rickshaw,140.0,Transport,2026-10-05,2026-10,Monday,False
+M4,M4-0146,Lunch at canteen,80.0,Food,2026-10-05,2026-10,Monday,False
+M4,M4-0150,Uber ride,45.0,Transport,2026-10-06,2026-10,Tuesday,False
+M4,M4-0153,Rickshaw,90.0,Transport,2026-10-06,2026-10,Tuesday,False
+M4,M4-0149,Lunch at canteen,115.0,Food,2026-10-06,2026-10,Tuesday,False
+M4,M4-0151,Rickshaw,60.0,Transport,2026-10-06,2026-10,Tuesday,False
+M4,M4-0152,Metro rail,140.0,Transport,2026-10-06,2026-10,Tuesday,False
+M4,M4-0148,Biryani,80.0,Food,2026-10-06,2026-10,Tuesday,False
+M4,M4-0155,Biryani,205.0,Food,2026-10-07,2026-10,Wednesday,False
+M4,M4-0154,Biryani,175.0,Food,2026-10-07,2026-10,Wednesday,False
+M4,M4-0156,Tea and snacks,135.0,Food,2026-10-07,2026-10,Wednesday,False
+M4,M4-0157,Cng to campus,30.0,Transport,2026-10-07,2026-10,Wednesday,False
+M4,M4-0159,Breakfast,185.0,Food,2026-10-08,2026-10,Thursday,False
+M4,M4-0158,Lunch at canteen,45.0,Food,2026-10-08,2026-10,Thursday,False
+M4,M4-0161,Lunch at canteen,50.0,Food,2026-10-09,2026-10,Friday,True
+M4,M4-0160,Lunch at canteen,200.0,Food,2026-10-09,2026-10,Friday,True
+M4,M4-0162,Breakfast,120.0,Food,2026-10-09,2026-10,Friday,True
+M4,M4-0164,Tea and snacks,125.0,Food,2026-10-10,2026-10,Saturday,True
+M4,M4-0166,Photocopy,100.0,Education,2026-10-10,2026-10,Saturday,True
+M4,M4-0167,Movie ticket,900.0,Other,2026-10-10,2026-10,Saturday,True
+M4,M4-0165,Stationery,120.0,Education,2026-10-10,2026-10,Saturday,True
+M4,M4-0170,Dinner outside,120.0,Food,2026-10-11,2026-10,Sunday,False
+M4,M4-0168,Breakfast,155.0,Food,2026-10-11,2026-10,Sunday,False
+M4,M4-0171,Uber ride,85.0,Transport,2026-10-11,2026-10,Sunday,False
+M4,M4-0169,Coffee,55.0,Food,2026-10-11,2026-10,Sunday,False
+M4,M4-0172,Dinner outside,40.0,Food,2026-10-12,2026-10,Monday,False
+M4,M4-0173,Lunch at canteen,50.0,Food,2026-10-12,2026-10,Monday,False
+M4,M4-0177,Photocopy,105.0,Education,2026-10-12,2026-10,Monday,False
+M4,M4-0175,Rickshaw,50.0,Transport,2026-10-12,2026-10,Monday,False
+M4,M4-0174,Coffee,100.0,Food,2026-10-12,2026-10,Monday,False
+M4,M4-0176,Rickshaw,170.0,Transport,2026-10-12,2026-10,Monday,False
+M4,M4-0178,Printing notes,220.0,Education,2026-10-13,2026-10,Tuesday,False
+M4,M4-0180,Breakfast,85.0,Food,2026-10-14,2026-10,Wednesday,False
+M4,M4-0179,Dinner outside,40.0,Food,2026-10-14,2026-10,Wednesday,False
+M4,M4-0181,Lunch at canteen,45.0,Food,2026-10-14,2026-10,Wednesday,False
+M4,M4-0185,Haircut,115.0,Other,2026-10-15,2026-10,Thursday,False
+M4,M4-0182,Dinner outside,85.0,Food,2026-10-15,2026-10,Thursday,False
+M4,M4-0183,Lunch at canteen,125.0,Food,2026-10-15,2026-10,Thursday,False
+M4,M4-0184,Photocopy,275.0,Education,2026-10-15,2026-10,Thursday,False
+M4,M4-0187,Breakfast,120.0,Food,2026-10-16,2026-10,Friday,True
+M4,M4-0189,Tea and snacks,40.0,Food,2026-10-16,2026-10,Friday,True
+M4,M4-0186,Coffee,60.0,Food,2026-10-16,2026-10,Friday,True
+M4,M4-0191,Electricity share,210.0,Bills,2026-10-16,2026-10,Friday,True
+M4,M4-0188,Fuchka with friends,40.0,Food,2026-10-16,2026-10,Friday,True
+M4,M4-0190,Rickshaw,60.0,Transport,2026-10-16,2026-10,Friday,True
+M4,M4-0196,T-shirt,105.0,Other,2026-10-17,2026-10,Saturday,True
+M4,M4-0194,Coffee,90.0,Food,2026-10-17,2026-10,Saturday,True
+M4,M4-0192,Fuchka with friends,140.0,Food,2026-10-17,2026-10,Saturday,True
+M4,M4-0195,Rickshaw,75.0,Transport,2026-10-17,2026-10,Saturday,True
+M4,M4-0197,Medicine,350.0,Other,2026-10-17,2026-10,Saturday,True
+M4,M4-0193,Fuchka with friends,190.0,Food,2026-10-17,2026-10,Saturday,True
+M4,M4-0199,Fuchka with friends,40.0,Food,2026-10-18,2026-10,Sunday,False
+M4,M4-0200,Uber ride,75.0,Transport,2026-10-18,2026-10,Sunday,False
+M4,M4-0198,Coffee,80.0,Food,2026-10-18,2026-10,Sunday,False
+M4,M4-0203,Gym fee,550.0,Bills,2026-10-19,2026-10,Monday,False
+M4,M4-0201,Coffee,110.0,Food,2026-10-19,2026-10,Monday,False
+M4,M4-0204,Python book,340.0,Education,2026-10-19,2026-10,Monday,False
+M4,M4-0202,Biryani,150.0,Food,2026-10-19,2026-10,Monday,False
+M4,M4-0207,Gym fee,135.0,Bills,2026-10-20,2026-10,Tuesday,False
+M4,M4-0205,Tea and snacks,50.0,Food,2026-10-20,2026-10,Tuesday,False
+M4,M4-0206,Uber ride,60.0,Transport,2026-10-20,2026-10,Tuesday,False
+M4,M4-0208,Uber ride,85.0,Transport,2026-10-21,2026-10,Wednesday,False
+M4,M4-0209,Rickshaw,145.0,Transport,2026-10-21,2026-10,Wednesday,False
+M4,M4-0211,Fuchka with friends,75.0,Food,2026-10-22,2026-10,Thursday,False
+M4,M4-0210,Dinner outside,130.0,Food,2026-10-22,2026-10,Thursday,False
+M4,M4-0212,Tea and snacks,140.0,Food,2026-10-23,2026-10,Friday,True
+M4,M4-0214,Uber ride,90.0,Transport,2026-10-23,2026-10,Friday,True
+M4,M4-0215,Gym fee,465.0,Bills,2026-10-23,2026-10,Friday,True
+M4,M4-0213,Lunch at canteen,65.0,Food,2026-10-23,2026-10,Friday,True
+M4,M4-0216,Haircut,130.0,Other,2026-10-23,2026-10,Friday,True
+M4,M4-0222,Gift for friend,235.0,Other,2026-10-24,2026-10,Saturday,True
+M4,M4-0218,Lunch at canteen,95.0,Food,2026-10-24,2026-10,Saturday,True
+M4,M4-0219,Bus fare,175.0,Transport,2026-10-24,2026-10,Saturday,True
+M4,M4-0221,Python book,340.0,Education,2026-10-24,2026-10,Saturday,True
+M4,M4-0217,Lunch at canteen,125.0,Food,2026-10-24,2026-10,Saturday,True
+M4,M4-0220,Cng to campus,125.0,Transport,2026-10-24,2026-10,Saturday,True
+M4,M4-0224,Fuchka with friends,60.0,Food,2026-10-25,2026-10,Sunday,False
+M4,M4-0226,Game top-up,380.0,Other,2026-10-25,2026-10,Sunday,False
+M4,M4-0227,T-shirt,265.0,Other,2026-10-25,2026-10,Sunday,False
+M4,M4-0223,Coffee,100.0,Food,2026-10-25,2026-10,Sunday,False
+M4,M4-0225,Cng to campus,185.0,Transport,2026-10-25,2026-10,Sunday,False
+M4,M4-0229,Tea and snacks,200.0,Food,2026-10-26,2026-10,Monday,False
+M4,M4-0230,Dinner outside,45.0,Food,2026-10-26,2026-10,Monday,False
+M4,M4-0231,Rickshaw,95.0,Transport,2026-10-26,2026-10,Monday,False
+M4,M4-0232,Bus fare,80.0,Transport,2026-10-26,2026-10,Monday,False
+M4,M4-0228,Breakfast,50.0,Food,2026-10-26,2026-10,Monday,False
+M4,M4-0235,Metro rail,45.0,Transport,2026-10-27,2026-10,Tuesday,False
+M4,M4-0236,Uber ride,85.0,Transport,2026-10-27,2026-10,Tuesday,False
+M4,M4-0234,Tea and snacks,110.0,Food,2026-10-27,2026-10,Tuesday,False
+M4,M4-0233,Breakfast,110.0,Food,2026-10-27,2026-10,Tuesday,False
+M4,M4-0237,Medicine,215.0,Other,2026-10-27,2026-10,Tuesday,False
+M4,M4-0238,Coffee,45.0,Food,2026-10-28,2026-10,Wednesday,False
+M4,M4-0241,Bus fare,110.0,Transport,2026-10-28,2026-10,Wednesday,False
+M4,M4-0240,Bus fare,65.0,Transport,2026-10-28,2026-10,Wednesday,False
+M4,M4-0243,Biryani,130.0,Food,2026-10-29,2026-10,Thursday,False
+M4,M4-0244,Bus fare,110.0,Transport,2026-10-29,2026-10,Thursday,False
+M4,M4-0242,Tea and snacks,45.0,Food,2026-10-29,2026-10,Thursday,False
+M4,M4-0246,Gym fee,325.0,Bills,2026-10-30,2026-10,Friday,True
+M4,M4-0247,Game top-up,165.0,Other,2026-10-30,2026-10,Friday,True
+M4,M4-0245,Coffee,85.0,Food,2026-10-30,2026-10,Friday,True
+M4,M4-0249,Tea and snacks,245.0,Food,2026-10-31,2026-10,Saturday,True
+M4,M4-0250,Coffee,140.0,Food,2026-10-31,2026-10,Saturday,True
+M4,M4-0248,Biryani,175.0,Food,2026-10-31,2026-10,Saturday,True
+M4,M4-0251,Biryani,95.0,Food,2026-10-31,2026-10,Saturday,True
+M4,M4-0253,Dinner outside,55.0,Food,2026-11-01,2026-11,Sunday,False
+M4,M4-0254,Uber ride,175.0,Transport,2026-11-01,2026-11,Sunday,False
+M4,M4-0252,Breakfast,185.0,Food,2026-11-01,2026-11,Sunday,False
+M4,M4-0256,Fuchka with friends,105.0,Food,2026-11-02,2026-11,Monday,False
+M4,M4-0257,Lunch at canteen,75.0,Food,2026-11-02,2026-11,Monday,False
+M4,M4-0258,Metro rail,95.0,Transport,2026-11-02,2026-11,Monday,False
+M4,M4-0255,Tea and snacks,155.0,Food,2026-11-02,2026-11,Monday,False
+M4,M4-0259,Rickshaw,45.0,Transport,2026-11-02,2026-11,Monday,False
+M4,M4-0260,Cng to campus,95.0,Transport,2026-11-03,2026-11,Tuesday,False
+M4,M4-0264,Mobile recharge,385.0,Bills,2026-11-04,2026-11,Wednesday,False
+M4,M4-0262,Breakfast,240.0,Food,2026-11-04,2026-11,Wednesday,False
+M4,M4-0261,Biryani,155.0,Food,2026-11-04,2026-11,Wednesday,False
+M4,M4-0263,Bus fare,95.0,Transport,2026-11-04,2026-11,Wednesday,False
+M4,M4-0266,Tea and snacks,260.0,Food,2026-11-05,2026-11,Thursday,False
+M4,M4-0265,Biryani,150.0,Food,2026-11-05,2026-11,Thursday,False
+M4,M4-0267,Stationery,225.0,Education,2026-11-05,2026-11,Thursday,False
+M4,M4-0268,Cng to campus,80.0,Transport,2026-11-06,2026-11,Friday,True
+M4,M4-0269,Breakfast,170.0,Food,2026-11-07,2026-11,Saturday,True
+M4,M4-0270,Fuchka with friends,160.0,Food,2026-11-07,2026-11,Saturday,True
+M4,M4-0275,Bus fare,125.0,Transport,2026-11-08,2026-11,Sunday,False
+M4,M4-0272,Coffee,80.0,Food,2026-11-08,2026-11,Sunday,False
+M4,M4-0274,Fuchka with friends,110.0,Food,2026-11-08,2026-11,Sunday,False
+M4,M4-0276,Photocopy,130.0,Education,2026-11-08,2026-11,Sunday,False
+M4,M4-0273,Dinner outside,75.0,Food,2026-11-08,2026-11,Sunday,False
+M4,M4-0271,Lunch at canteen,155.0,Food,2026-11-08,2026-11,Sunday,False
+M4,M4-0277,Breakfast,190.0,Food,2026-11-09,2026-11,Monday,False
+M4,M4-0278,Python book,330.0,Education,2026-11-09,2026-11,Monday,False
+M4,M4-0280,Haircut,105.0,Other,2026-11-09,2026-11,Monday,False
+M4,M4-0279,Lab manual,135.0,Education,2026-11-09,2026-11,Monday,False
+M4,M4-0281,Coffee,165.0,Food,2026-11-10,2026-11,Tuesday,False
+M4,M4-0282,Cng to campus,115.0,Transport,2026-11-10,2026-11,Tuesday,False
+M4,M4-0288,Rickshaw,165.0,Transport,2026-11-11,2026-11,Wednesday,False
+M4,M4-0284,Cng to campus,40.0,Transport,2026-11-11,2026-11,Wednesday,False
+M4,M4-0286,Bus fare,70.0,Transport,2026-11-11,2026-11,Wednesday,False
+M4,M4-0287,Uber ride,115.0,Transport,2026-11-11,2026-11,Wednesday,False
+M4,M4-0285,Uber ride,55.0,Transport,2026-11-11,2026-11,Wednesday,False
+M4,M4-0283,Fuchka with friends,140.0,Food,2026-11-11,2026-11,Wednesday,False
+M4,M4-0289,Printing notes,345.0,Education,2026-11-11,2026-11,Wednesday,False
+M4,M4-0294,Tea and snacks,265.0,Food,2026-11-12,2026-11,Thursday,False
+M4,M4-0296,Uber ride,140.0,Transport,2026-11-12,2026-11,Thursday,False
+M4,M4-0292,Lunch at canteen,60.0,Food,2026-11-12,2026-11,Thursday,False
+M4,M4-0291,Breakfast,90.0,Food,2026-11-12,2026-11,Thursday,False
+M4,M4-0290,Fuchka with friends,70.0,Food,2026-11-12,2026-11,Thursday,False
+M4,M4-0293,Lunch at canteen,125.0,Food,2026-11-12,2026-11,Thursday,False
+M4,M4-0297,Movie ticket,535.0,Other,2026-11-12,2026-11,Thursday,False
+M4,M4-0298,Lunch at canteen,60.0,Food,2026-11-13,2026-11,Friday,True
+M4,M4-0299,Bus fare,120.0,Transport,2026-11-13,2026-11,Friday,True
+M4,M4-0300,Rickshaw,40.0,Transport,2026-11-13,2026-11,Friday,True
+M4,M4-0303,Tea and snacks,235.0,Food,2026-11-14,2026-11,Saturday,True
+M4,M4-0306,Gift for friend,495.0,Other,2026-11-14,2026-11,Saturday,True
+M4,M4-0305,Cng to campus,130.0,Transport,2026-11-14,2026-11,Saturday,True
+M4,M4-0304,Fuchka with friends,165.0,Food,2026-11-14,2026-11,Saturday,True
+M4,M4-0302,Fuchka with friends,50.0,Food,2026-11-14,2026-11,Saturday,True
+M4,M4-0301,Fuchka with friends,195.0,Food,2026-11-14,2026-11,Saturday,True
+M4,M4-0307,Biryani,225.0,Food,2026-11-15,2026-11,Sunday,False
+M4,M4-0308,Breakfast,120.0,Food,2026-11-15,2026-11,Sunday,False
+M4,M4-0309,Bus fare,45.0,Transport,2026-11-15,2026-11,Sunday,False
+M4,M4-0310,Gym fee,255.0,Bills,2026-11-16,2026-11,Monday,False
+M4,M4-0311,T-shirt,125.0,Other,2026-11-16,2026-11,Monday,False
+M4,M4-0312,Coffee,80.0,Food,2026-11-17,2026-11,Tuesday,False
+M4,M4-0313,Uber ride,125.0,Transport,2026-11-17,2026-11,Tuesday,False
+M4,M4-0314,Gift for friend,585.0,Other,2026-11-17,2026-11,Tuesday,False
+M4,M4-0317,Coffee,70.0,Food,2026-11-18,2026-11,Wednesday,False
+M4,M4-0318,Internet bill,145.0,Bills,2026-11-18,2026-11,Wednesday,False
+M4,M4-0315,Biryani,80.0,Food,2026-11-18,2026-11,Wednesday,False
+M4,M4-0316,Lunch at canteen,145.0,Food,2026-11-18,2026-11,Wednesday,False
+M4,M4-0324,Rickshaw,40.0,Transport,2026-11-19,2026-11,Thursday,False
+M4,M4-0320,Dinner outside,170.0,Food,2026-11-19,2026-11,Thursday,False
+M4,M4-0321,Uber ride,135.0,Transport,2026-11-19,2026-11,Thursday,False
+M4,M4-0323,Cng to campus,40.0,Transport,2026-11-19,2026-11,Thursday,False
+M4,M4-0322,Rickshaw,90.0,Transport,2026-11-19,2026-11,Thursday,False
+M4,M4-0319,Lunch at canteen,40.0,Food,2026-11-19,2026-11,Thursday,False
+M4,M4-0327,Medicine,180.0,Other,2026-11-20,2026-11,Friday,True
+M4,M4-0326,Lunch at canteen,50.0,Food,2026-11-20,2026-11,Friday,True
+M4,M4-0325,Coffee,170.0,Food,2026-11-20,2026-11,Friday,True
+M4,M4-0331,Fuchka with friends,200.0,Food,2026-11-21,2026-11,Saturday,True
+M4,M4-0330,Fuchka with friends,200.0,Food,2026-11-21,2026-11,Saturday,True
+M4,M4-0333,Medicine,130.0,Other,2026-11-21,2026-11,Saturday,True
+M4,M4-0329,Tea and snacks,35.0,Food,2026-11-21,2026-11,Saturday,True
+M4,M4-0332,Breakfast,135.0,Food,2026-11-21,2026-11,Saturday,True
+M4,M4-0328,Lunch at canteen,150.0,Food,2026-11-21,2026-11,Saturday,True
+M4,M4-0334,Internet bill,140.0,Bills,2026-11-22,2026-11,Sunday,False
+M4,M4-0336,Bus fare,45.0,Transport,2026-11-23,2026-11,Monday,False
+M4,M4-0335,Dinner outside,65.0,Food,2026-11-23,2026-11,Monday,False
+M4,M4-0339,Printing notes,260.0,Education,2026-11-24,2026-11,Tuesday,False
+M4,M4-0340,Game top-up,780.0,Other,2026-11-24,2026-11,Tuesday,False
+M4,M4-0338,Online course,395.0,Education,2026-11-24,2026-11,Tuesday,False
+M4,M4-0337,Fuchka with friends,70.0,Food,2026-11-24,2026-11,Tuesday,False
+M4,M4-0341,Dinner outside,80.0,Food,2026-11-25,2026-11,Wednesday,False
+M4,M4-0342,Uber ride,105.0,Transport,2026-11-25,2026-11,Wednesday,False
+M4,M4-0344,Lunch at canteen,115.0,Food,2026-11-26,2026-11,Thursday,False
+M4,M4-0345,Fuchka with friends,55.0,Food,2026-11-26,2026-11,Thursday,False
+M4,M4-0343,Coffee,65.0,Food,2026-11-26,2026-11,Thursday,False
+M4,M4-0349,Tea and snacks,55.0,Food,2026-11-27,2026-11,Friday,True
+M4,M4-0352,Movie ticket,240.0,Other,2026-11-27,2026-11,Friday,True
+M4,M4-0351,Stationery,75.0,Education,2026-11-27,2026-11,Friday,True
+M4,M4-0348,Lunch at canteen,210.0,Food,2026-11-27,2026-11,Friday,True
+M4,M4-0350,Tea and snacks,75.0,Food,2026-11-27,2026-11,Friday,True
+M4,M4-0353,Lunch at canteen,190.0,Food,2026-11-28,2026-11,Saturday,True
+M4,M4-0354,Lab manual,180.0,Education,2026-11-28,2026-11,Saturday,True
+M4,M4-0355,Lab manual,270.0,Education,2026-11-29,2026-11,Sunday,False
+M4,M4-0356,Uber ride,60.0,Transport,2026-11-30,2026-11,Monday,False
